@@ -414,6 +414,21 @@ def main() -> int:
     ok("blocked API: leg pools on football-data-only games hold no player legs and no statistics by half (could never be graded)",
        bad(raw4) > 20 and bad(pools[0]) == 0 and bad(pools[1]) == 0 and len(pools[0]) > 5 and int((~S.gradable(raw4)).sum()) == bad(raw4),
        (bad(raw4), int((~S.gradable(raw4)).sum()), bad(pools[0]), bad(pools[1]), len(pools[0])))
+    # the unders arm (before the 5th is graded)
+    run_quiet(S.slips, day4.isoformat(), con, (3, 6), None, 1, True, (7,))
+    U = pd.read_sql("SELECT p.type, p.scope, p.side, p.p_book FROM slips s JOIN slip_legs l USING (matchday, slip_id) JOIN predictions p "
+                    "ON p.row_key = l.row_key AND p.matchday = l.matchday WHERE s.strategy LIKE 'unders%'", con)
+    ok("unders slips: only full-time goal-total unders, book 60-90%, and the arm is in the bandit",
+       len(U) > 3 and (U.type == "TOTAL").all() and (U.scope == "FT").all() and (U.side == "under").all() and U.p_book.between(.6, .9).all()
+       and "unders" in set(S.arm_stats(con).strategy), U.head())
+
+    lp = run_quiet(S.leg_pool, day4.isoformat(), con)[0]
+    raw_half = raw4[raw4.scope.isin(["H1", "H2"]) & ~((raw4.scope == "H2") & raw4.type.isin(["TOTAL", "TEAM_TOTAL"]) & (raw4.side == "under"))]
+    ok("no double chance legs in the leg pool", len(raw4[raw4.type == "DC"]) > 5 and not (lp.type == "DC").any(), lp.type.value_counts().head())
+    ok("half legs: only second-half goal unders reach the leg pool",
+       len(raw_half) > 20 and not (lp.scope == "H1").any() and lp[lp.scope == "H2"].type.isin(["TOTAL", "TEAM_TOTAL"]).all()
+       and (lp[lp.scope == "H2"].side == "under").all() and int((~S.half_ok(raw4)).sum()) == len(raw_half),
+       (len(raw_half), lp.groupby(["scope", "type"]).size().head(10)))
     x0 = W.fx[g4[0]]
     id0 = S.fd_id(code[x0["league"]["id"]], 2026, W.fd_name(x0["teams"]["home"]["id"]), W.fd_name(x0["teams"]["away"]["id"]))
     ok("a game in no fixture list is built from its board, with the id football-data's results will give it",

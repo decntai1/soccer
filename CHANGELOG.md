@@ -1,5 +1,31 @@
 # Changelog: soccer system (decntai1/soccer)
 
+## 2026-11-30 slips: no double chances; weekend graded; out-of-sample check of the 28-29 Nov rules
+- Weekend 26-29 Nov graded from football-data (64 games, 33 slips: 10 won, 40.39 back).
+- Out of sample (the 64 new games) vs in sample (the first 89), slip-range legs: FT goal unders +0.3% (was +3.4%);
+  second-half goal unders -4.4% (was +4.7%: the 29 Nov half rule did NOT hold; kept, since all other half legs were
+  -4.4% too and worse before); statistics with model > book+5 -5.6% (was -14.3%); double chances -7.7% (was -8.1%).
+- Double chances are the one result that held: leg_pool drops type DC for every strategy. 1 Dec slips rebuilt
+  before kick-off.
+- selftest: 67 checks.
+
+## 2026-11-29 slips: half legs only as second-half goal unders
+- 29 Nov stats-9x lost only on "draw or Pisa, first half" @1.20 (Arezzo led at the break; model 77% vs book 79%).
+- First 89 graded games, slip-range legs (book 60-90%), goal and result markets by half: four filters compared in
+  sample. Second-half goal unders only: won 83.2% vs book 75.9%, +4.7% a leg, positive in both 20-22 Nov (+5.1%) and
+  24 Nov on (+4.1%); everything else by half: -6.3% a leg (first-half team-total overs -33.5%, first-half "no draw"
+  double chances -14.1%). half_ok(): leg_pool and statedge_pool keep a half leg only if it is a second-half game or
+  team goal under. In-sample on 89 games: tested by the ledger from here on. Sunday's slips not rebuilt (games live).
+- selftest: 66 checks (new check fails with the filter off).
+
+## 2026-11-28 slips: new arm "unders" (full-time goal-total unders)
+- Over the first 89 graded games (27,205 rows), slip-range legs (book 60-90%): full-time goal unders won 82.4% where the
+  book said 77.4% (630 rows, +3.4% per leg), the only group above the book. Statistics legs where the model is more than
+  5 points above the book did worst (corners: won 57% vs book 69%). Not significant on 89 games: tested as an arm.
+- unders_pool(): FT TOTAL unders, book 60-90%, price >= 1.15, one line per game (least margin). ARMS now book, stats,
+  votes, statedge, unders; bandit 2 samples them all. Sunday 29 Nov slips rebuilt before any kick-off.
+- selftest: 65 checks.
+
 ## 2026-11-28 price: in-play captures skipped; slip legs survive a re-price
 - Saturday was re-captured 1-2 minutes before the 15:00 kick-offs. newest_captures() now skips a capture taken during
   the game (2 minutes to 3 hours after kick-off by its file time): in-play prices are never priced. A file dated days

@@ -1298,13 +1298,25 @@ def gradable(P: pd.DataFrame) -> pd.Series:
     return ~(fd_only & (P.type.isin(PLAYER_T) | by_half_stat | (P.type == "BOOKING_PTS")))
 
 
+def half_ok(P: pd.DataFrame) -> pd.Series:
+    """Legs on one half: only second-half goal unders (game or team total). Set 2026-11-29 from the first 89 graded
+    games, slip-range legs (book 60-90%): second-half goal unders won 83.2% where the book said 75.9% (+4.7% a leg,
+    positive in both the first weekend and the week after); every other half leg lost 6.3% a leg (first-half double
+    chances and overs worst; the losing 9x leg of 29 Nov was a first-half double chance)."""
+    half = P.scope.isin(["H1", "H2"])
+    h2_under = (P.scope == "H2") & P.type.isin(["TOTAL", "TEAM_TOTAL"]) & (P.side == "under")
+    return ~half | h2_under
+
+
 def leg_pool(day: str, con, out: Path | None = None) -> pd.DataFrame:
     P = pd.read_sql("SELECT * FROM predictions WHERE matchday = ? AND status = 'open' AND type IS NOT NULL", con, params=[day])
     if P.empty:
         return P
     ok = (P.p_method == "no_vig") & P.p_book.between(*LEG_P) & (P.odds >= LEG_MIN_ODDS) & P.flag.isna() & P.fixture_id.notna()   # rules 1, 2
     ok &= ~P.type.isin(["DNB", "BOOKING_PTS"])                   # DNB's price is "given no draw"; booking points cannot be graded yet
+    ok &= P.type != "DC"     # double chances: -8.1% a leg on the first 89 graded games, -7.7% on the next 64 (2026-11-30)
     ok &= gradable(P)
+    ok &= half_ok(P)
     side1 = P[(P.type == "1X2") & (P.scope == "FT")].sort_values("p_book").groupby("game").tail(1).set_index("game")
     fav = {g: (r.side if r.p_book >= SIDE_MIN else None) for g, r in side1.iterrows()}
     is_side = P.type.isin(["1X2", "AH", "EH"])
@@ -1372,7 +1384,7 @@ def statedge_pool(day: str, con, band=STATEDGE_ODDS) -> pd.DataFrame:
     if P.empty:
         return P
     ok = (P.p_method == "no_vig") & P.type.isin(STAT_T) & P.odds.between(*band) & P.flag.isna() & P.fixture_id.notna() & P.p_model.notna()
-    ok &= gradable(P)
+    ok &= gradable(P) & half_ok(P)
     P = P[ok & (P.p_model > P.p_book)].copy()
     P["family"] = [family(t, s) for t, s in zip(P.type, P.scope)]
     P["quantity"] = [quantity(t, s) for t, s in zip(P.type, P.subject)]
@@ -1382,10 +1394,32 @@ def statedge_pool(day: str, con, band=STATEDGE_ODDS) -> pd.DataFrame:
     return P.sort_values("edge", ascending=False).groupby(["game", "quantity"]).head(1).reset_index(drop=True)
 
 
+def unders_pool(day: str, con) -> pd.DataFrame:
+    """Full-time goal-total unders only, book 60-90%, price >= 1.15, one line per game (the one that costs the least
+    margin). Added 2026-11-28: on the first 89 graded games this was the only group of slip-range legs above the book
+    (won 82.4% where the book said 77.4%, 630 rows). A hypothesis from 89 games, tested here like any other arm."""
+    P = pd.read_sql("SELECT * FROM predictions WHERE matchday = ? AND status = 'open' AND type = 'TOTAL' AND scope = 'FT' "
+                    "AND side = 'under'", con, params=[day])
+    if P.empty:
+        return P
+    ok = (P.p_method == "no_vig") & P.flag.isna() & P.fixture_id.notna() & P.p_book.between(0.60, 0.90) & (P.odds >= 1.15)
+    P = P[ok].copy()
+    P["p"] = P.p_book
+    P["value"] = P.p_book * P.odds
+    P["family"] = [family(t, s) for t, s in zip(P.type, P.scope)]
+    P["quantity"] = [quantity(t, s) for t, s in zip(P.type, P.subject)]
+    P["votes"] = 0
+    P["score"] = np.log(P.value)
+    return P.sort_values("value", ascending=False).groupby("game").head(1).reset_index(drop=True)
+
+
+ARMS = ["book", "stats", "votes", "statedge", "unders"]
+
+
 def arm_stats(con) -> pd.DataFrame:
     S = pd.read_sql("SELECT strategy, target, paid FROM slips WHERE status = 'graded' AND result != 'void'", con)
     rows = []
-    for st in list(STRATEGIES) + ["statedge"]:
+    for st in ARMS:
         for tg in sorted(set(S.target) | {3.0, 6.0, 9.0}):
             x = S[(S.strategy == st) & (S.target == tg)].paid - 1
             n, sd0 = len(x), math.sqrt(max(tg - 1, 0.5))
@@ -1429,9 +1463,12 @@ def slips(day: str, con, targets=(3, 6, 9), out: Path | None = None, seed: int |
         print(f"  statedge pool: {len(SE)} statistics legs at {STATEDGE_ODDS[0]}-{STATEDGE_ODDS[1]} where the team numbers rate them above the book"
               + (f" (best: {SE.game.iloc[0][:30]} {SE.market.iloc[0][:30]} {SE.selection.iloc[0][:18]} @{SE.odds.iloc[0]:.2f}, "
                  f"book {SE.p_book.iloc[0]:.0%}, model {SE.p_model.iloc[0]:.0%})" if len(SE) else ""))
-    for st, pick in list(STRATEGIES.items()) + [("statedge", lambda P: SE)]:
+    UP = unders_pool(day, con)
+    if not quiet:
+        print(f"  unders pool: {len(UP)} full-time goal-total unders (book 60-90%, one per game)")
+    for st, pick in list(STRATEGIES.items()) + [("statedge", lambda P: SE), ("unders", lambda P: UP)]:
         used = set()                                             # no quantity in two slips of one strategy
-        cand = pick(pool) if (len(pool) or st == "statedge") else pool
+        cand = pick(pool) if (len(pool) or st in ("statedge", "unders")) else pool
         for kind, tg in [("x", t) for t in targets] + [("legs", n) for n in legs]:
             c = cand[[(g, q) not in used for g, q in zip(cand.game, cand.quantity)]] if len(cand) else cand
             L = (build_slip(c, tg, "score") if kind == "x" else fixed_legs(c, int(tg))) if len(c) else None
