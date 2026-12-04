@@ -422,6 +422,9 @@ def main() -> int:
        len(U) > 3 and (U.type == "TOTAL").all() and (U.scope == "FT").all() and (U.side == "under").all() and U.p_book.between(.6, .9).all()
        and "unders" in set(S.arm_stats(con).strategy), U.head())
 
+    run_quiet(S.slips, day4.isoformat(), con, (5, 10), None, 1, True, ())
+    pk = pd.read_sql("SELECT target FROM slips WHERE matchday = ? AND played = 1", con, params=[day4.isoformat()])
+    ok("a target never used before (5x, 10x) still gets a bandit pick", {5.0, 10.0} <= set(pk.target), pk.target.tolist())
     lp = run_quiet(S.leg_pool, day4.isoformat(), con)[0]
     raw_half = raw4[raw4.scope.isin(["H1", "H2"]) & ~((raw4.scope == "H2") & raw4.type.isin(["TOTAL", "TEAM_TOTAL"]) & (raw4.side == "under"))]
     ok("no double chance legs in the leg pool", len(raw4[raw4.type == "DC"]) > 5 and not (lp.type == "DC").any(), lp.type.value_counts().head())
@@ -429,6 +432,14 @@ def main() -> int:
        len(raw_half) > 20 and not (lp.scope == "H1").any() and lp[lp.scope == "H2"].type.isin(["TOTAL", "TEAM_TOTAL"]).all()
        and (lp[lp.scope == "H2"].side == "under").all() and int((~S.half_ok(raw4)).sum()) == len(raw_half),
        (len(raw_half), lp.groupby(["scope", "type"]).size().head(10)))
+    # stale rows kept for old slips are never picked again (before the 5th is graded)
+    con.execute("UPDATE predictions SET captured = '2000-01-01T00:00' WHERE row_key IN (SELECT row_key FROM predictions "
+                "WHERE matchday = ? AND status = 'open' AND type = 'TOTAL' AND scope = 'FT' LIMIT 40)", (day4.isoformat(),))
+    stale = set(pd.read_sql("SELECT row_key FROM predictions WHERE captured = '2000-01-01T00:00'", con).row_key)
+    pools = run_quiet(lambda: (S.leg_pool(day4.isoformat(), con), S.statedge_pool(day4.isoformat(), con), S.unders_pool(day4.isoformat(), con)))[0]
+    ok("rows older than the game's newest capture (kept only as old slip legs) never enter a leg pool",
+       len(stale) > 5 and not any(set(x.row_key) & stale for x in pools), [len(set(x.row_key) & stale) for x in pools])
+
     x0 = W.fx[g4[0]]
     id0 = S.fd_id(code[x0["league"]["id"]], 2026, W.fd_name(x0["teams"]["home"]["id"]), W.fd_name(x0["teams"]["away"]["id"]))
     ok("a game in no fixture list is built from its board, with the id football-data's results will give it",

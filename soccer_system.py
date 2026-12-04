@@ -1298,6 +1298,15 @@ def gradable(P: pd.DataFrame) -> pd.Series:
     return ~(fd_only & (P.type.isin(PLAYER_T) | by_half_stat | (P.type == "BOOKING_PTS")))
 
 
+def fresh(P: pd.DataFrame) -> pd.Series:
+    """Only rows of a game's newest capture. A re-price keeps the rows that are legs of existing slips (so they stay
+    gradable) even when the fresh board no longer lists them; a rebuild of the slips must not pick those stale prices."""
+    if P.empty or "captured" not in P:
+        return pd.Series(True, index=P.index)
+    newest = P.groupby("game").captured.transform("max")
+    return P.captured.isna() | (P.captured == newest)
+
+
 def half_ok(P: pd.DataFrame) -> pd.Series:
     """Legs on one half: only second-half goal unders (game or team total). Set 2026-11-29 from the first 89 graded
     games, slip-range legs (book 60-90%): second-half goal unders won 83.2% where the book said 75.9% (+4.7% a leg,
@@ -1317,6 +1326,7 @@ def leg_pool(day: str, con, out: Path | None = None) -> pd.DataFrame:
     ok &= P.type != "DC"     # double chances: -8.1% a leg on the first 89 graded games, -7.7% on the next 64 (2026-11-30)
     ok &= gradable(P)
     ok &= half_ok(P)
+    ok &= fresh(P)
     side1 = P[(P.type == "1X2") & (P.scope == "FT")].sort_values("p_book").groupby("game").tail(1).set_index("game")
     fav = {g: (r.side if r.p_book >= SIDE_MIN else None) for g, r in side1.iterrows()}
     is_side = P.type.isin(["1X2", "AH", "EH"])
@@ -1384,7 +1394,7 @@ def statedge_pool(day: str, con, band=STATEDGE_ODDS) -> pd.DataFrame:
     if P.empty:
         return P
     ok = (P.p_method == "no_vig") & P.type.isin(STAT_T) & P.odds.between(*band) & P.flag.isna() & P.fixture_id.notna() & P.p_model.notna()
-    ok &= gradable(P) & half_ok(P)
+    ok &= gradable(P) & half_ok(P) & fresh(P)
     P = P[ok & (P.p_model > P.p_book)].copy()
     P["family"] = [family(t, s) for t, s in zip(P.type, P.scope)]
     P["quantity"] = [quantity(t, s) for t, s in zip(P.type, P.subject)]
@@ -1403,6 +1413,9 @@ def unders_pool(day: str, con) -> pd.DataFrame:
     if P.empty:
         return P
     ok = (P.p_method == "no_vig") & P.flag.isna() & P.fixture_id.notna() & P.p_book.between(0.60, 0.90) & (P.odds >= 1.15)
+    newest = pd.read_sql("SELECT game, MAX(captured) AS c FROM predictions WHERE matchday = ? AND status = 'open' GROUP BY game",
+                         con, params=[day]).set_index("game").c
+    ok &= P.captured.isna() | (P.captured == P.game.map(newest))    # only the game's newest capture (see fresh())
     P = P[ok].copy()
     P["p"] = P.p_book
     P["value"] = P.p_book * P.odds
@@ -1416,11 +1429,11 @@ def unders_pool(day: str, con) -> pd.DataFrame:
 ARMS = ["book", "stats", "votes", "statedge", "unders"]
 
 
-def arm_stats(con) -> pd.DataFrame:
+def arm_stats(con, targets=()) -> pd.DataFrame:
     S = pd.read_sql("SELECT strategy, target, paid FROM slips WHERE status = 'graded' AND result != 'void'", con)
     rows = []
     for st in ARMS:
-        for tg in sorted(set(S.target) | {3.0, 6.0, 9.0}):
+        for tg in sorted(set(S.target) | {3.0, 6.0, 9.0} | {float(t) for t in targets}):     # a new target starts from the prior
             x = S[(S.strategy == st) & (S.target == tg)].paid - 1
             n, sd0 = len(x), math.sqrt(max(tg - 1, 0.5))
             sd = float(x.std(ddof=1)) if n >= 10 and x.std(ddof=1) > 0 else sd0
@@ -1444,7 +1457,7 @@ def slips(day: str, con, targets=(3, 6, 9), out: Path | None = None, seed: int |
     pool = leg_pool(day, con, out)
     con.execute("DELETE FROM slip_legs WHERE matchday = ? AND slip_id IN (SELECT slip_id FROM slips WHERE matchday = ? AND status = 'open')", [day, day])
     con.execute("DELETE FROM slips WHERE matchday = ? AND status = 'open'", [day])
-    A = arm_stats(con)
+    A = arm_stats(con, targets)
     rng = np.random.default_rng(seed)
     A["draw"] = rng.normal(A.post_mean, A.post_sd)
     A.loc[A.stopped, "draw"] = -np.inf

@@ -1,5 +1,19 @@
 # Changelog: soccer system (decntai1/soccer)
 
+## 2026-12-04 bandit: a new target gets a pick
+- Slips asked at 5x and 10x (5 Dec): arm_stats only listed targets already graded (plus 3/6/9), so no bandit pick.
+  arm_stats(con, targets) now adds the asked targets; a new target starts from the prior (the book's margin).
+- 1 Dec graded (23 games, 5 of 16 slips won, 25.73 back). 4 Dec re-priced on the 17:05 captures and the slips
+  rebuilt before the 17:30 kick-offs (Sheffield Utd v West Ham added).
+- selftest: 69 checks (new check fails without the change).
+
+## 2026-12-01 slips: legs only from a game's newest capture
+- 1 Dec re-captured at 11:54 (boards of 30 Nov 19:36 already priced). The re-price keeps rows that are legs of
+  existing slips; the rebuild of the slips then deleted those slips and picked 2 such stale rows again (book-9x: Luton
+  -0 @1.25; stats-9x: Huddersfield-Stevenage corners under 12.5), prices no longer on the board.
+- fresh(): leg_pool, statedge_pool and unders_pool take only rows of the game's newest capture. 5 stale rows cleared.
+- selftest: 68 checks (new check fails with the filter off).
+
 ## 2026-11-30 slips: no double chances; weekend graded; out-of-sample check of the 28-29 Nov rules
 - Weekend 26-29 Nov graded from football-data (64 games, 33 slips: 10 won, 40.39 back).
 - Out of sample (the 64 new games) vs in sample (the first 89), slip-range legs: FT goal unders +0.3% (was +3.4%);
