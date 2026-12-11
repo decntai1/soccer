@@ -4,6 +4,8 @@
 #                   today or later, build paper slips, grade every past board day with open rows, report.
 # Push of boards:   price every board folder dated today or later and build the paper slips.
 # Manual "backtest": download the football-data.co.uk CSVs and run bandit 1 on every past season.
+# Manual "espn-audit": which statistics ESPN has for ~34 leagues -> results/espn_audit_<date>.md (+ raw samples).
+# ESPN (site.api.espn.com, free, no key): finished games of the last 4 days -> data/espn_*.csv on every daily run.
 #
 # Repo layout:
 #   soccer_ingest.py soccer_model.py soccer_system.py soccer_bandit.py soccer_selftest.py soccer_fake.py
@@ -21,7 +23,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "daily | backtest | lineups"
+        description: "daily | backtest | lineups | espn-audit"
         default: daily
       date:
         description: "date to grade or to fetch lineups for (YYYY-MM-DD); empty = yesterday / today, UTC"
@@ -79,6 +81,21 @@ jobs:
         run: |
           y=$(date -u +%Y); m=$(date -u +%-m); [ "$m" -lt 7 ] && y=$((y - 1))
           python soccer_bandit.py download --seasons "$((y - 2))-$y" | tail -3
+
+      - name: ESPN results (free, no key; same-night statistics, lineups, cards by half)
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'daily')
+        continue-on-error: true        # ESPN is unofficial: a refusal must not stop the grading
+        run: |
+          set -o pipefail
+          mkdir -p results
+          python soccer_espn.py ingest --days 4 2>&1 | tee "results/espn-$(date -u +%F_%H%M).txt"
+
+      - name: ESPN coverage audit (manual)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'espn-audit'
+        run: |
+          set -o pipefail
+          mkdir -p results
+          python soccer_espn.py audit --days 21 --per 5 2>&1 | tee "results/espn-audit-$(date -u +%F_%H%M).txt"
 
       - name: Ingest
         id: ingest
