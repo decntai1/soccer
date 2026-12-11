@@ -485,6 +485,50 @@ def main() -> int:
     (pick2, out_ip) = run_quiet(lambda: {k: os.path.basename(v[0]) for k, v in S.newest_captures(str(cdir)).items()})
     ok("a capture taken after kick-off (in-play prices) is never used", set(pick2.values()) == {"x_0723.net.json"} and "in-play" in out_ip, (pick2, out_ip))
 
+    # ---------------------------------------------------------------- G. ESPN results feed (synthetic json, no network)
+    import soccer_espn as E
+    sb = {"events": [{"id": "9001", "status": {"type": {"completed": True, "state": "post"}}},
+                     {"id": "9002", "status": {"type": {"completed": False, "state": "pre"}}}]}
+    st = lambda d: [{"name": k, "displayValue": v} for k, v in d.items()]
+    summ = {"header": {"competitions": [{"date": "2026-12-09T19:45Z", "status": {"type": {"name": "STATUS_FULL_TIME"}},
+              "competitors": [{"homeAway": "home", "score": "2", "team": {"id": "1", "displayName": "Lincoln City"}},
+                              {"homeAway": "away", "score": "1", "team": {"id": "2", "displayName": "Stoke City"}}]}]},
+            "boxscore": {"teams": [
+              {"homeAway": "home", "team": {"id": "1"}, "statistics": st({"totalShots": "15", "shotsOnTarget": "8", "wonCorners": "2",
+                 "foulsCommitted": "9", "yellowCards": "1", "redCards": "0", "possessionPct": "34.8", "tackleSuccess": "73%"})},
+              {"homeAway": "away", "team": {"id": "2"}, "statistics": st({"totalShots": "11", "shotsOnTarget": "3", "wonCorners": "9",
+                 "foulsCommitted": "14", "yellowCards": "3", "redCards": "0", "possessionPct": "65.2"})}]},
+            "keyEvents": [
+              {"type": {"text": "Goal"}, "scoringPlay": True, "period": {"number": 1}, "clock": {"displayValue": "30'"}, "team": {"id": "1"}},
+              {"type": {"text": "Yellow Card"}, "period": {"number": 1}, "clock": {"displayValue": "40'"}, "team": {"id": "2"}},
+              {"type": {"text": "Yellow Card"}, "period": {"number": 2}, "clock": {"displayValue": "70'"}, "team": {"id": "2"}},
+              {"type": {"text": "Goal - Header"}, "scoringPlay": True, "period": {"number": 2}, "clock": {"displayValue": "80'"}, "team": {"id": "2"}},
+              {"type": {"text": "Penalty - Scored"}, "scoringPlay": True, "period": {"number": 2}, "clock": {"displayValue": "88'"}, "team": {"id": "1"}},
+              {"type": {"text": "Substitution"}, "period": {"number": 2}, "team": {"id": "1"}}],
+            "gameInfo": {"officials": [{"displayName": "M Corlett", "position": {"name": "Referee"}}]},
+            "rosters": [{"homeAway": "home", "roster": [{"starter": True, "athlete": {"id": "7", "displayName": "R Hackett"},
+                                                          "position": {"abbreviation": "F"}}]}]}
+    calls = []
+    fake = lambda url: (calls.append(url), sb if "scoreboard" in url else summ if "event=9001" in url else None)[1]
+    out_e, E.OUT = E.OUT, str(tmp / "espn")
+    (G1, out_es) = run_quiet(lambda: E.ingest(days=3, leagues=["eng.2"], fetch=fake, today=dt.date(2026, 12, 10)))
+    g = pd.read_csv(tmp / "espn" / "espn_games.csv", dtype={"event_id": str})
+    r = g.iloc[0]
+    ok("espn: finished game parsed (score, shots, SOT, corners, fouls, cards, possession, referee); unfinished game skipped",
+       len(g) == 1 and (r.hg, r.ag, r.h_shots, r.a_sot, r.a_corners, r.h_fouls, r.a_yellow, r.h_red, r.a_possession) == (2, 1, 15, 3, 9, 9, 3, 0, 65.2)
+       and r.referee == "M Corlett" and not any("event=9002" in c for c in calls), (g.T, calls))
+    ok("espn: half-time score and first-half cards from the timed events; substitutions ignored",
+       (r.ht_hg, r.ht_ag, r.a_yellow_h1, r.h_yellow_h1) == (1, 0, 1, 0)
+       and len(pd.read_csv(tmp / "espn" / "espn_events.csv")) == 5, r)
+    ok("espn: every statistic kept in the long table, unknown names too",
+       (pd.read_csv(tmp / "espn" / "espn_stats_long.csv").name == "tackleSuccess").sum() == 1)
+    n_calls = len(calls)
+    run_quiet(lambda: E.ingest(days=3, leagues=["eng.2"], fetch=fake, today=dt.date(2026, 12, 10)))
+    ok("espn: a second run asks only the scoreboard (games with statistics are not fetched again), no duplicate rows",
+       len(calls) - n_calls == 1 and len(pd.read_csv(tmp / "espn" / "espn_games.csv")) == 1
+       and len(pd.read_csv(tmp / "espn" / "espn_events.csv")) == 5, calls[n_calls:])
+    E.OUT = out_e
+
     width = max(len(n) for n, _, _ in checks)
     for n, good, info in checks:
         print(f"  {'ok  ' if good else 'FAIL'} {n:<{width}}" + ("" if good else f"\n       {str(info)[:1500]}"))
