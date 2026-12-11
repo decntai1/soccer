@@ -1,6 +1,7 @@
 """ESPN results feed for the soccer system (site.api.espn.com, free, no key, unofficial).
 
     python soccer_espn.py ingest [--days 4] [--leagues eng.2,esp.2]   # finished games -> data/espn_*.csv
+    python soccer_espn.py ingest --since 2026-07-15                    # backfill the season (match days only)
     python soccer_espn.py audit  [--days 21] [--per 5] [--leagues all] # which statistics ESPN has, per league
 
 ingest writes (SOCCER_OUT, default data/), one row per game, appended and de-duplicated on event_id:
@@ -12,6 +13,7 @@ ingest writes (SOCCER_OUT, default data/), one row per game, appended and de-dup
 audit writes results/espn_audit_<date>.md (+ one raw summary per league in results/espn_samples/) so the parser
 can be checked against the real JSON.
 
+ESPN refuses date ranges, so the scoreboard is asked one day at a time.
 The feed is unofficial: one request every ~0.8 s, a browser-like user agent, a few hundred requests a day at most.
 Nothing here needs a key or a secret.
 """
@@ -53,6 +55,7 @@ def get(url, fetch=None):
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             if e.code in (400, 404):
+                print(f"  ESPN {e.code}: {url.split('/soccer/')[-1]}")
                 return None
             if e.code in (403, 429):
                 print(f"  ESPN refused ({e.code}): stopping politely")
@@ -75,9 +78,37 @@ def finished(ev):
     return bool(st.get("completed")) or st.get("state") == "post"
 
 
-def scoreboard(lg, d0, d1, fetch=None):
-    js = get(f"{BASE}/{lg}/scoreboard?dates={d0:%Y%m%d}-{d1:%Y%m%d}&limit=400", fetch) or {}
-    return js.get("events") or []
+def match_days(lg, d0, d1, fetch=None):
+    """Days ESPN lists as match days for the league (leagues[0].calendar), d0..d1, newest first. Falls back to every
+    day when the calendar is missing or unreadable."""
+    js = get(f"{BASE}/{lg}/scoreboard", fetch) or {}
+    cal = ((js.get("leagues") or [{}])[0]).get("calendar") or []
+    days = set()
+    for c in cal:
+        v = c if isinstance(c, str) else (c.get("startDate") or c.get("value") or "") if isinstance(c, dict) else ""
+        try:
+            days.add(pd.Timestamp(v).date())
+        except (ValueError, TypeError):
+            pass
+    days = sorted((d for d in days if d0 <= d <= d1), reverse=True)
+    if not days:
+        n = (d1 - d0).days
+        days = [d1 - dt.timedelta(days=i) for i in range(n + 1)]
+    return days
+
+
+def scoreboard(lg, d0, d1, fetch=None, want=None, days=None):
+    """Games of the days d1 back to d0, newest day first. ESPN refuses date ranges (400), so one request a day.
+    want: stop once this many finished games are found (the audit)."""
+    seen, out = set(), []
+    for d in days or [d1 - dt.timedelta(days=i) for i in range((d1 - d0).days + 1)]:
+        js = get(f"{BASE}/{lg}/scoreboard?dates={d:%Y%m%d}", fetch) or {}
+        for e in js.get("events") or []:
+            if str(e.get("id")) not in seen:
+                seen.add(str(e.get("id"))); out.append(e)
+        if want and sum(1 for e in out if finished(e)) >= want:
+            break
+    return out
 
 
 def parse(js, lg, eid):
@@ -150,7 +181,8 @@ def append(name, rows, key="event_id"):
     return len(rows)
 
 
-def ingest(days=4, leagues=LEAGUES, fetch=None, today=None):
+def ingest(days=4, leagues=LEAGUES, fetch=None, today=None, since=None):
+    """since: backfill from that date (match days from ESPN's calendar only); else the last `days` days."""
     os.makedirs(OUT, exist_ok=True)
     today = today or dt.datetime.now(dt.timezone.utc).date()
     have = set()
@@ -160,7 +192,8 @@ def ingest(days=4, leagues=LEAGUES, fetch=None, today=None):
         have = set(g[g.h_shots.notna() | g.h_corners.notna()].event_id) if "h_shots" in g else set()
     G, L, E, U = [], [], [], []
     for lg in leagues:
-        evs = scoreboard(lg, today - dt.timedelta(days=days), today, fetch)
+        d0 = since or today - dt.timedelta(days=days)
+        evs = scoreboard(lg, d0, today, fetch, days=match_days(lg, d0, today, fetch) if since else None)
         done = [e for e in evs if finished(e) and str(e.get("id")) not in have]
         for e in done:
             js = get(f"{BASE}/{lg}/summary?event={e['id']}", fetch)
@@ -185,12 +218,13 @@ def ingest(days=4, leagues=LEAGUES, fetch=None, today=None):
     return G
 
 
-def audit(days=21, per=5, leagues=AUDIT_LEAGUES, fetch=None, today=None):
+def audit(days=14, per=5, leagues=AUDIT_LEAGUES, fetch=None, today=None):
     today = today or dt.datetime.now(dt.timezone.utc).date()
     os.makedirs(os.path.join(RESULTS, "espn_samples"), exist_ok=True)
     out = []
     for lg in leagues:
-        evs = [e for e in scoreboard(lg, today - dt.timedelta(days=days), today, fetch) if finished(e)][-per:]
+        evs = [e for e in scoreboard(lg, today - dt.timedelta(days=days), today - dt.timedelta(days=1), fetch, want=per)
+               if finished(e)][:per]
         rows = []
         for i, e in enumerate(evs):
             js = get(f"{BASE}/{lg}/summary?event={e['id']}", fetch)
@@ -224,11 +258,17 @@ def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     a = sub.add_parser("ingest"); a.add_argument("--days", type=int, default=4); a.add_argument("--leagues", default="")
-    b = sub.add_parser("audit"); b.add_argument("--days", type=int, default=21); b.add_argument("--per", type=int, default=5)
+    a.add_argument("--since", default="", help="backfill from this date, e.g. 2026-07-15")
+    b = sub.add_parser("audit"); b.add_argument("--days", type=int, default=14); b.add_argument("--per", type=int, default=5)
     b.add_argument("--leagues", default="all")
     x = ap.parse_args()
     if x.cmd == "ingest":
-        ingest(x.days, x.leagues.split(",") if x.leagues else LEAGUES)
+        lgs = x.leagues.split(",") if x.leagues else LEAGUES
+        if x.since:                                   # one league at a time: a timeout keeps the leagues already done
+            for lg in lgs:
+                ingest(x.days, [lg], since=dt.date.fromisoformat(x.since))
+        else:
+            ingest(x.days, lgs)
     else:
         audit(x.days, x.per, AUDIT_LEAGUES if x.leagues == "all" else x.leagues.split(","))
 

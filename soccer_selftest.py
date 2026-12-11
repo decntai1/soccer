@@ -509,24 +509,35 @@ def main() -> int:
             "rosters": [{"homeAway": "home", "roster": [{"starter": True, "athlete": {"id": "7", "displayName": "R Hackett"},
                                                           "position": {"abbreviation": "F"}}]}]}
     calls = []
-    fake = lambda url: (calls.append(url), sb if "scoreboard" in url else summ if "event=9001" in url else None)[1]
+    fake = lambda url: (calls.append(url), (None if "-" in url.split("dates=")[-1] else sb) if "scoreboard" in url   # a date range is refused, like ESPN
+                        else summ if "event=9001" in url else None)[1]
     out_e, E.OUT = E.OUT, str(tmp / "espn")
     (G1, out_es) = run_quiet(lambda: E.ingest(days=3, leagues=["eng.2"], fetch=fake, today=dt.date(2026, 12, 10)))
-    g = pd.read_csv(tmp / "espn" / "espn_games.csv", dtype={"event_id": str})
+    gp = tmp / "espn" / "espn_games.csv"
+    g = pd.read_csv(gp, dtype={"event_id": str}) if gp.exists() else pd.DataFrame([{c: None for c in ("event_id", "hg", "ag", "h_shots", "a_sot", "a_corners", "h_fouls", "a_yellow", "h_red",
+                                                                   "a_possession", "referee", "ht_hg", "ht_ag", "a_yellow_h1", "h_yellow_h1")}])
     r = g.iloc[0]
     ok("espn: finished game parsed (score, shots, SOT, corners, fouls, cards, possession, referee); unfinished game skipped",
        len(g) == 1 and (r.hg, r.ag, r.h_shots, r.a_sot, r.a_corners, r.h_fouls, r.a_yellow, r.h_red, r.a_possession) == (2, 1, 15, 3, 9, 9, 3, 0, 65.2)
        and r.referee == "M Corlett" and not any("event=9002" in c for c in calls), (g.T, calls))
     ok("espn: half-time score and first-half cards from the timed events; substitutions ignored",
        (r.ht_hg, r.ht_ag, r.a_yellow_h1, r.h_yellow_h1) == (1, 0, 1, 0)
-       and len(pd.read_csv(tmp / "espn" / "espn_events.csv")) == 5, r)
+       and (tmp / "espn" / "espn_events.csv").exists() and len(pd.read_csv(tmp / "espn" / "espn_events.csv")) == 5, r)
     ok("espn: every statistic kept in the long table, unknown names too",
-       (pd.read_csv(tmp / "espn" / "espn_stats_long.csv").name == "tackleSuccess").sum() == 1)
+       (tmp / "espn" / "espn_stats_long.csv").exists() and (pd.read_csv(tmp / "espn" / "espn_stats_long.csv").name == "tackleSuccess").sum() == 1)
     n_calls = len(calls)
     run_quiet(lambda: E.ingest(days=3, leagues=["eng.2"], fetch=fake, today=dt.date(2026, 12, 10)))
-    ok("espn: a second run asks only the scoreboard (games with statistics are not fetched again), no duplicate rows",
-       len(calls) - n_calls == 1 and len(pd.read_csv(tmp / "espn" / "espn_games.csv")) == 1
+    ok("espn: a second run asks only the scoreboards, one per day (games with statistics are not fetched again), no duplicate rows",
+       len(calls) - n_calls == 4 and all("scoreboard?dates=" in c for c in calls[n_calls:]) and gp.exists() and len(pd.read_csv(gp)) == 1
        and len(pd.read_csv(tmp / "espn" / "espn_events.csv")) == 5, calls[n_calls:])
+    cal = {"leagues": [{"calendar": ["2026-11-28T08:00Z", "2026-12-05T08:00Z", "2027-01-02T08:00Z"]}], "events": []}
+    calls2 = []
+    fake2 = lambda url: (calls2.append(url), cal if url.endswith("/scoreboard") else fake(url))[1]
+    E.OUT = str(tmp / "espn2")
+    run_quiet(lambda: E.ingest(leagues=["eng.2"], fetch=fake2, today=dt.date(2026, 12, 10), since=dt.date(2026, 11, 1)))
+    asked = sorted(c.split("dates=")[1] for c in calls2 if "dates=" in c)
+    ok("espn backfill: only the calendar's match days in range are asked (not every day, not future days), games written",
+       asked == ["20261128", "20261205"] and (tmp / "espn2" / "espn_games.csv").exists(), (asked, calls2[:4]))
     E.OUT = out_e
 
     width = max(len(n) for n, _, _ in checks)
