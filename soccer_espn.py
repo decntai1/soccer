@@ -10,6 +10,8 @@ ingest writes (SOCCER_OUT, default data/), one row per game, appended and de-dup
     espn_stats_long.csv every statistic ESPN returned (event_id, side, name, value): nothing is thrown away
     espn_events.csv    goals and cards with period and minute (cards and goals by half)
     espn_lineups.csv   starters and substitutes
+    espn_player_stats.csv every player statistic (event_id, player, name, value): goals, assists, shots, shots on
+                       target, fouls committed ... (player cards come from espn_events.csv, which names the player)
 audit writes results/espn_audit_<date>.md (+ one raw summary per league in results/espn_samples/) so the parser
 can be checked against the real JSON.
 
@@ -143,7 +145,8 @@ def parse(js, lg, eid):
         ha = side_of.get(str((k.get("team") or {}).get("id")))
         if kind == "goal" and "own goal" in typ:
             pass  # ESPN credits the team that benefits; kept as is
-        evs.append(dict(event_id=str(eid), kind=kind, side=ha, period=per,
+        who = next(((x.get("athlete") or {}).get("displayName") for x in k.get("participants") or [] if x.get("athlete")), None)
+        evs.append(dict(event_id=str(eid), kind=kind, side=ha, period=per, player=who,
                         minute=(k.get("clock") or {}).get("displayValue"), text=(k.get("type") or {}).get("text")))
         if kind == "goal" and per == 1 and ha in ht:
             ht[ha] += 1
@@ -157,15 +160,20 @@ def parse(js, lg, eid):
                 if "referee" in str((o.get("position") or {}).get("name") or o.get("position", "")).lower()
                 and "assistant" not in str((o.get("position") or {}).get("name") or "").lower()), None)
     row["referee"] = ref or (offs[0].get("displayName") if offs else None)
-    lineups = []
+    lineups, pstats = [], []
     for r in js.get("rosters") or []:
-        ha = r.get("homeAway")
+        ha = r.get("homeAway") or side_of.get(str((r.get("team") or {}).get("id")))
         for p in r.get("roster") or []:
-            lineups.append(dict(event_id=str(eid), side=ha, player=(p.get("athlete") or {}).get("displayName"),
-                                player_id=(p.get("athlete") or {}).get("id"), starter=bool(p.get("starter")),
+            name, pid = (p.get("athlete") or {}).get("displayName"), (p.get("athlete") or {}).get("id")
+            lineups.append(dict(event_id=str(eid), side=ha, player=name, player_id=pid, starter=bool(p.get("starter")),
                                 pos=(p.get("position") or {}).get("abbreviation"),
                                 sub_in=bool(p.get("subbedIn")), sub_out=bool(p.get("subbedOut"))))
-    return row, longs, evs, lineups
+            for st in p.get("stats") or []:              # player statistics: goals, assists, shots, SOG, fouls ...
+                n = st.get("name") or st.get("abbreviation")
+                if n:
+                    v = st.get("value") if st.get("value") is not None else num(st.get("displayValue"))
+                    pstats.append(dict(event_id=str(eid), side=ha, player_id=pid, player=name, name=n, value=v))
+    return row, longs, evs, lineups, pstats
 
 
 def append(name, rows, key="event_id"):
@@ -190,7 +198,7 @@ def ingest(days=4, leagues=LEAGUES, fetch=None, today=None, since=None):
     if os.path.exists(p):
         g = pd.read_csv(p, dtype={"event_id": str})
         have = set(g[g.h_shots.notna() | g.h_corners.notna()].event_id) if "h_shots" in g else set()
-    G, L, E, U = [], [], [], []
+    G, L, E, U, PS = [], [], [], [], []
     for lg in leagues:
         d0 = since or today - dt.timedelta(days=days)
         evs = scoreboard(lg, d0, today, fetch, days=match_days(lg, d0, today, fetch) if since else None)
@@ -199,11 +207,12 @@ def ingest(days=4, leagues=LEAGUES, fetch=None, today=None, since=None):
             js = get(f"{BASE}/{lg}/summary?event={e['id']}", fetch)
             if not js:
                 continue
-            r, lo, ev, lu = parse(js, lg, e["id"])
-            G.append(r); L += lo; E += ev; U += lu
+            r, lo, ev, lu, ps = parse(js, lg, e["id"])
+            G.append(r); L += lo; E += ev; U += lu; PS += ps
         print(f"  {lg}: {len(evs)} games listed, {len(done)} new finished, "
               f"{sum(1 for r in G if r['league'] == lg and r.get('h_corners') is not None)} with corners")
-    for name, rows in (("espn_games.csv", G), ("espn_stats_long.csv", L), ("espn_events.csv", E), ("espn_lineups.csv", U)):
+    for name, rows in (("espn_games.csv", G), ("espn_stats_long.csv", L), ("espn_events.csv", E), ("espn_lineups.csv", U),
+                       ("espn_player_stats.csv", PS)):
         if name != "espn_games.csv" and rows:            # re-fetched games replace all their old rows
             ids = {r["event_id"] for r in rows}
             pth = os.path.join(OUT, name)
@@ -238,10 +247,12 @@ def audit(days=14, per=5, leagues=AUDIT_LEAGUES, fetch=None, today=None):
         has = lambda col: sum(1 for r, *_ in rows if r.get(col) is not None)
         out.append(dict(league=lg, finished=n,
                         **{c: f"{has('h_' + c)}/{n}" for c in ("shots", "sot", "corners", "fouls", "yellow", "red")},
-                        card_minutes=f"{sum(1 for r, lo, ev, lu in rows if any(x['kind'] != 'goal' for x in ev))}/{n}",
-                        lineups=f"{sum(1 for r, lo, ev, lu in rows if lu)}/{n}",
+                        card_minutes=f"{sum(1 for r, lo, ev, lu, ps in rows if any(x['kind'] != 'goal' for x in ev))}/{n}",
+                        lineups=f"{sum(1 for r, lo, ev, lu, ps in rows if lu)}/{n}",
+                        player_stats=f"{sum(1 for r, lo, ev, lu, ps in rows if ps)}/{n}",
+                        player_stat_names=" ".join(sorted({x['name'] for r, lo, ev, lu, ps in rows for x in ps}))[:200],
                         referee=f"{sum(1 for r, *_ in rows if r.get('referee'))}/{n}",
-                        stat_names=len({x['name'] for r, lo, ev, lu in rows for x in lo})))
+                        stat_names=len({x['name'] for r, lo, ev, lu, ps in rows for x in lo})))
         print(f"  {lg}: {out[-1]}")
     T = pd.DataFrame(out)
     path = os.path.join(RESULTS, f"espn_audit_{today}.md")

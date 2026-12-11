@@ -507,7 +507,10 @@ def main() -> int:
               {"type": {"text": "Substitution"}, "period": {"number": 2}, "team": {"id": "1"}}],
             "gameInfo": {"officials": [{"displayName": "M Corlett", "position": {"name": "Referee"}}]},
             "rosters": [{"homeAway": "home", "roster": [{"starter": True, "athlete": {"id": "7", "displayName": "R Hackett"},
-                                                          "position": {"abbreviation": "F"}}]}]}
+                                                          "position": {"abbreviation": "F"},
+                                                          "stats": [{"name": "totalShots", "value": 4.0}, {"name": "shotsOnTarget", "displayValue": "2"},
+                                                                    {"name": "foulsCommitted", "value": 1.0}]}]}]}
+    summ["keyEvents"][1]["participants"] = [{"athlete": {"displayName": "B Wilmot"}}]
     calls = []
     fake = lambda url: (calls.append(url), (None if "-" in url.split("dates=")[-1] else sb) if "scoreboard" in url   # a date range is refused, like ESPN
                         else summ if "event=9001" in url else None)[1]
@@ -525,6 +528,11 @@ def main() -> int:
        and (tmp / "espn" / "espn_events.csv").exists() and len(pd.read_csv(tmp / "espn" / "espn_events.csv")) == 5, r)
     ok("espn: every statistic kept in the long table, unknown names too",
        (tmp / "espn" / "espn_stats_long.csv").exists() and (pd.read_csv(tmp / "espn" / "espn_stats_long.csv").name == "tackleSuccess").sum() == 1)
+    pst = pd.read_csv(tmp / "espn" / "espn_player_stats.csv") if (tmp / "espn" / "espn_player_stats.csv").exists() else pd.DataFrame(columns=["player", "name", "value"])
+    evt = pd.read_csv(tmp / "espn" / "espn_events.csv") if (tmp / "espn" / "espn_events.csv").exists() else pd.DataFrame(columns=["player"])
+    ok("espn: player statistics kept (shots 4, shots on target 2, fouls 1) and the carded player named",
+       dict(zip(pst.name, pst.value)) == {"totalShots": 4, "shotsOnTarget": 2, "foulsCommitted": 1}
+       and (pst.player == "R Hackett").all() and "B Wilmot" in set(evt.player.dropna()), (pst, evt))
     n_calls = len(calls)
     run_quiet(lambda: E.ingest(days=3, leagues=["eng.2"], fetch=fake, today=dt.date(2026, 12, 10)))
     ok("espn: a second run asks only the scoreboards, one per day (games with statistics are not fetched again), no duplicate rows",
