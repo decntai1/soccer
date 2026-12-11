@@ -5,8 +5,9 @@
     python soccer_espn.py audit  [--days 21] [--per 5] [--leagues all] # which statistics ESPN has, per league
 
 ingest writes (SOCCER_OUT, default data/), one row per game, appended and de-duplicated on event_id:
-    espn_games.csv     event_id, league, kickoff, home, away, hg, ag, ht_hg, ht_ag, referee + the team statistics
+    espn_games.csv     event_id, league, kickoff, home, away, hg, ag, ht_hg, ht_ag + the team statistics
                        as h_<stat> / a_<stat> (shots, sot, corners, fouls, yellow, red, offsides, possession, saves ...)
+                       (ESPN's summary carries no referee: `referee` stays empty; football-data has it for England)
     espn_stats_long.csv every statistic ESPN returned (event_id, side, name, value): nothing is thrown away
     espn_events.csv    goals and cards with period and minute (cards and goals by half)
     espn_lineups.csv   starters and substitutes
@@ -134,6 +135,16 @@ def parse(js, lg, eid):
             longs.append(dict(event_id=str(eid), side=ha, name=n, value=v))
         for col, names in STATS.items():
             row[f"{ha[0]}_{col}"] = next((num(got[n]) for n in names if n in got), None)
+    # ESPN sends zeros where it has no data (seen: aut.1, eng.5): a game with no shots, corners or fouls on either
+    # side has no statistics; shots on target below the goals scored (sco.2: 0 and 0 in a 1-2) is not real either
+    if all(not row.get(f"{h}_{c}") for h in "ha" for c in ("shots", "sot", "corners", "fouls")):
+        for h in "ha":
+            for c in STATS:
+                if c not in ("yellow", "red"):
+                    row[f"{h}_{c}"] = None
+    for h, goals in (("h", row.get("hg")), ("a", row.get("ag"))):
+        if row.get(f"{h}_sot") is not None and goals is not None and row[f"{h}_sot"] < goals:
+            row[f"{h}_sot"] = None
     evs, ht = [], {"home": 0, "away": 0}
     for k in js.get("keyEvents") or []:
         typ = ((k.get("type") or {}).get("text") or "").lower()

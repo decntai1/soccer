@@ -11,6 +11,7 @@ from __future__ import annotations
 import contextlib
 import datetime as dt
 import io
+import json
 import os
 import shutil
 import sys
@@ -546,6 +547,14 @@ def main() -> int:
     asked = sorted(c.split("dates=")[1] for c in calls2 if "dates=" in c)
     ok("espn backfill: only the calendar's match days in range are asked (not every day, not future days), games written",
        asked == ["20261128", "20261205"] and (tmp / "espn2" / "espn_games.csv").exists(), (asked, calls2[:4]))
+    z = json.loads(json.dumps(summ))
+    for t in z["boxscore"]["teams"]:
+        t["statistics"] = st({"totalShots": "0", "shotsOnTarget": "0", "wonCorners": "0", "foulsCommitted": "0", "yellowCards": "2"})
+    rz = E.parse(z, "aut.1", "1")[0]
+    z["boxscore"]["teams"][1]["statistics"] = st({"totalShots": "17", "shotsOnTarget": "0", "wonCorners": "7", "foulsCommitted": "9"})
+    rs = E.parse(z, "sco.2", "2")[0]
+    ok("espn: an all-zero statistics block is missing data, not a 0-0 (cards kept); shots on target below the goals is dropped",
+       rz["h_shots"] is None and rz["a_corners"] is None and rz["h_yellow"] == 2 and rs["a_sot"] is None and rs["a_shots"] == 17, (rz, rs))
     E.OUT = out_e
 
     width = max(len(n) for n, _, _ in checks)
