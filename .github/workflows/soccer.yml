@@ -42,6 +42,7 @@ concurrency:                           # two runs must never commit the ledger a
   cancel-in-progress: false
 
 env:
+  PYTHONUNBUFFERED: "1"              # logs written as they happen, also when a step is cancelled
   SOCCER_CACHE: cache
   SOCCER_OUT: data
   SOCCER_DB: ledger/soccer.sqlite
