@@ -6,6 +6,8 @@
 # Manual "backtest": download the football-data.co.uk CSVs and run bandit 1 on every past season.
 # Manual "espn-audit": which statistics ESPN has for ~34 leagues -> results/espn_audit_<date>.md (+ raw samples).
 # ESPN (site.api.espn.com, free, no key): finished games of the last 4 days -> data/espn_*.csv on every daily run.
+# Manual "espn-backfill": every finished game of the season so far (from the date input, default 2026-07-25); ~30-40 min,
+#                   re-run it if it times out: games already fetched are skipped.
 #
 # Repo layout:
 #   soccer_ingest.py soccer_model.py soccer_system.py soccer_bandit.py soccer_selftest.py soccer_fake.py
@@ -23,10 +25,10 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "daily | backtest | lineups | espn-audit"
+        description: "daily | backtest | lineups | espn-audit | espn-backfill"
         default: daily
       date:
-        description: "date to grade or to fetch lineups for (YYYY-MM-DD); empty = yesterday / today, UTC"
+        description: "date to grade / fetch lineups for / espn-backfill from (YYYY-MM-DD); empty = yesterday / today / 2026-07-25"
         required: false
       seasons:
         description: "backtest seasons, e.g. 2015-2025"
@@ -96,6 +98,16 @@ jobs:
           set -o pipefail
           mkdir -p results
           python soccer_espn.py audit --days 21 --per 5 2>&1 | tee "results/espn-audit-$(date -u +%F_%H%M).txt"
+
+      - name: ESPN season backfill (manual)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'espn-backfill'
+        timeout-minutes: 55
+        run: |
+          set -o pipefail
+          mkdir -p results
+          python soccer_espn.py ingest --since "${DATE:-2026-07-25}" 2>&1 | tee "results/espn-backfill-$(date -u +%F_%H%M).txt"
+        env:
+          DATE: ${{ github.event.inputs.date }}
 
       - name: Ingest
         id: ingest
