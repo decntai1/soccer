@@ -659707,3 +659707,1179 @@ event_id,side,player_id,player,name,value
 401882288,away,406385,Jon Eceizabarrena,shotsOnTarget,0.0
 401882288,away,406385,Jon Eceizabarrena,totalGoals,0.0
 401882288,away,406385,Jon Eceizabarrena,totalShots,0.0
+401885027,home,231180,Lennart Grill,appearances,1.0
+401885027,home,231180,Lennart Grill,foulsCommitted,0.0
+401885027,home,231180,Lennart Grill,foulsSuffered,0.0
+401885027,home,231180,Lennart Grill,ownGoals,0.0
+401885027,home,231180,Lennart Grill,redCards,0.0
+401885027,home,231180,Lennart Grill,subIns,0.0
+401885027,home,231180,Lennart Grill,yellowCards,0.0
+401885027,home,231180,Lennart Grill,goalsConceded,0.0
+401885027,home,231180,Lennart Grill,saves,4.0
+401885027,home,231180,Lennart Grill,shotsFaced,0.0
+401885027,home,231180,Lennart Grill,goalAssists,0.0
+401885027,home,231180,Lennart Grill,shotsOnTarget,0.0
+401885027,home,231180,Lennart Grill,totalGoals,0.0
+401885027,home,231180,Lennart Grill,totalShots,0.0
+401885027,home,414492,Friedrich Müller,appearances,1.0
+401885027,home,414492,Friedrich Müller,foulsCommitted,0.0
+401885027,home,414492,Friedrich Müller,foulsSuffered,0.0
+401885027,home,414492,Friedrich Müller,ownGoals,0.0
+401885027,home,414492,Friedrich Müller,redCards,0.0
+401885027,home,414492,Friedrich Müller,subIns,0.0
+401885027,home,414492,Friedrich Müller,yellowCards,0.0
+401885027,home,414492,Friedrich Müller,goalsConceded,0.0
+401885027,home,414492,Friedrich Müller,shotsFaced,0.0
+401885027,home,414492,Friedrich Müller,goalAssists,0.0
+401885027,home,414492,Friedrich Müller,offsides,0.0
+401885027,home,414492,Friedrich Müller,shotsOnTarget,0.0
+401885027,home,414492,Friedrich Müller,totalGoals,0.0
+401885027,home,414492,Friedrich Müller,totalShots,0.0
+401885027,home,216080,Nicolai Rapp,appearances,1.0
+401885027,home,216080,Nicolai Rapp,foulsCommitted,0.0
+401885027,home,216080,Nicolai Rapp,foulsSuffered,0.0
+401885027,home,216080,Nicolai Rapp,ownGoals,0.0
+401885027,home,216080,Nicolai Rapp,redCards,0.0
+401885027,home,216080,Nicolai Rapp,subIns,0.0
+401885027,home,216080,Nicolai Rapp,yellowCards,0.0
+401885027,home,216080,Nicolai Rapp,goalsConceded,0.0
+401885027,home,216080,Nicolai Rapp,shotsFaced,0.0
+401885027,home,216080,Nicolai Rapp,goalAssists,0.0
+401885027,home,216080,Nicolai Rapp,offsides,0.0
+401885027,home,216080,Nicolai Rapp,shotsOnTarget,0.0
+401885027,home,216080,Nicolai Rapp,totalGoals,0.0
+401885027,home,216080,Nicolai Rapp,totalShots,0.0
+401885027,home,289694,Simon Straudi,appearances,1.0
+401885027,home,289694,Simon Straudi,foulsCommitted,0.0
+401885027,home,289694,Simon Straudi,foulsSuffered,0.0
+401885027,home,289694,Simon Straudi,ownGoals,0.0
+401885027,home,289694,Simon Straudi,redCards,0.0
+401885027,home,289694,Simon Straudi,subIns,0.0
+401885027,home,289694,Simon Straudi,yellowCards,0.0
+401885027,home,289694,Simon Straudi,goalsConceded,0.0
+401885027,home,289694,Simon Straudi,shotsFaced,0.0
+401885027,home,289694,Simon Straudi,goalAssists,1.0
+401885027,home,289694,Simon Straudi,offsides,0.0
+401885027,home,289694,Simon Straudi,shotsOnTarget,0.0
+401885027,home,289694,Simon Straudi,totalGoals,0.0
+401885027,home,289694,Simon Straudi,totalShots,1.0
+401885027,home,303921,Jonas Sterner,appearances,1.0
+401885027,home,303921,Jonas Sterner,foulsCommitted,1.0
+401885027,home,303921,Jonas Sterner,foulsSuffered,0.0
+401885027,home,303921,Jonas Sterner,ownGoals,0.0
+401885027,home,303921,Jonas Sterner,redCards,0.0
+401885027,home,303921,Jonas Sterner,subIns,0.0
+401885027,home,303921,Jonas Sterner,yellowCards,0.0
+401885027,home,303921,Jonas Sterner,goalsConceded,0.0
+401885027,home,303921,Jonas Sterner,shotsFaced,0.0
+401885027,home,303921,Jonas Sterner,goalAssists,0.0
+401885027,home,303921,Jonas Sterner,offsides,0.0
+401885027,home,303921,Jonas Sterner,shotsOnTarget,0.0
+401885027,home,303921,Jonas Sterner,totalGoals,0.0
+401885027,home,303921,Jonas Sterner,totalShots,0.0
+401885027,home,238522,Niklas Hauptmann,appearances,1.0
+401885027,home,238522,Niklas Hauptmann,foulsCommitted,0.0
+401885027,home,238522,Niklas Hauptmann,foulsSuffered,1.0
+401885027,home,238522,Niklas Hauptmann,ownGoals,0.0
+401885027,home,238522,Niklas Hauptmann,redCards,0.0
+401885027,home,238522,Niklas Hauptmann,subIns,0.0
+401885027,home,238522,Niklas Hauptmann,yellowCards,0.0
+401885027,home,238522,Niklas Hauptmann,goalsConceded,0.0
+401885027,home,238522,Niklas Hauptmann,shotsFaced,0.0
+401885027,home,238522,Niklas Hauptmann,goalAssists,0.0
+401885027,home,238522,Niklas Hauptmann,offsides,1.0
+401885027,home,238522,Niklas Hauptmann,shotsOnTarget,0.0
+401885027,home,238522,Niklas Hauptmann,totalGoals,0.0
+401885027,home,238522,Niklas Hauptmann,totalShots,0.0
+401885027,home,283345,Tobias Raschl,appearances,1.0
+401885027,home,283345,Tobias Raschl,foulsCommitted,0.0
+401885027,home,283345,Tobias Raschl,foulsSuffered,0.0
+401885027,home,283345,Tobias Raschl,ownGoals,0.0
+401885027,home,283345,Tobias Raschl,redCards,0.0
+401885027,home,283345,Tobias Raschl,subIns,0.0
+401885027,home,283345,Tobias Raschl,yellowCards,0.0
+401885027,home,283345,Tobias Raschl,goalsConceded,0.0
+401885027,home,283345,Tobias Raschl,shotsFaced,0.0
+401885027,home,283345,Tobias Raschl,goalAssists,0.0
+401885027,home,283345,Tobias Raschl,offsides,0.0
+401885027,home,283345,Tobias Raschl,shotsOnTarget,0.0
+401885027,home,283345,Tobias Raschl,totalGoals,0.0
+401885027,home,283345,Tobias Raschl,totalShots,0.0
+401885027,home,336760,Robert Wagner,appearances,1.0
+401885027,home,336760,Robert Wagner,foulsCommitted,4.0
+401885027,home,336760,Robert Wagner,foulsSuffered,0.0
+401885027,home,336760,Robert Wagner,ownGoals,0.0
+401885027,home,336760,Robert Wagner,redCards,0.0
+401885027,home,336760,Robert Wagner,subIns,0.0
+401885027,home,336760,Robert Wagner,yellowCards,0.0
+401885027,home,336760,Robert Wagner,goalsConceded,0.0
+401885027,home,336760,Robert Wagner,shotsFaced,0.0
+401885027,home,336760,Robert Wagner,goalAssists,0.0
+401885027,home,336760,Robert Wagner,offsides,0.0
+401885027,home,336760,Robert Wagner,shotsOnTarget,0.0
+401885027,home,336760,Robert Wagner,totalGoals,0.0
+401885027,home,336760,Robert Wagner,totalShots,2.0
+401885027,home,188414,Vincent Vermeij,appearances,1.0
+401885027,home,188414,Vincent Vermeij,foulsCommitted,0.0
+401885027,home,188414,Vincent Vermeij,foulsSuffered,0.0
+401885027,home,188414,Vincent Vermeij,ownGoals,0.0
+401885027,home,188414,Vincent Vermeij,redCards,0.0
+401885027,home,188414,Vincent Vermeij,subIns,0.0
+401885027,home,188414,Vincent Vermeij,yellowCards,0.0
+401885027,home,188414,Vincent Vermeij,goalsConceded,0.0
+401885027,home,188414,Vincent Vermeij,shotsFaced,0.0
+401885027,home,188414,Vincent Vermeij,goalAssists,0.0
+401885027,home,188414,Vincent Vermeij,offsides,0.0
+401885027,home,188414,Vincent Vermeij,shotsOnTarget,1.0
+401885027,home,188414,Vincent Vermeij,totalGoals,0.0
+401885027,home,188414,Vincent Vermeij,totalShots,2.0
+401885027,home,323830,Ben Bobzien,appearances,1.0
+401885027,home,323830,Ben Bobzien,foulsCommitted,2.0
+401885027,home,323830,Ben Bobzien,foulsSuffered,4.0
+401885027,home,323830,Ben Bobzien,ownGoals,0.0
+401885027,home,323830,Ben Bobzien,redCards,0.0
+401885027,home,323830,Ben Bobzien,subIns,0.0
+401885027,home,323830,Ben Bobzien,yellowCards,1.0
+401885027,home,323830,Ben Bobzien,goalsConceded,0.0
+401885027,home,323830,Ben Bobzien,shotsFaced,0.0
+401885027,home,323830,Ben Bobzien,goalAssists,0.0
+401885027,home,323830,Ben Bobzien,offsides,0.0
+401885027,home,323830,Ben Bobzien,shotsOnTarget,2.0
+401885027,home,323830,Ben Bobzien,totalGoals,1.0
+401885027,home,323830,Ben Bobzien,totalShots,3.0
+401885027,home,398005,Patrice Covic,appearances,1.0
+401885027,home,398005,Patrice Covic,foulsCommitted,1.0
+401885027,home,398005,Patrice Covic,foulsSuffered,1.0
+401885027,home,398005,Patrice Covic,ownGoals,0.0
+401885027,home,398005,Patrice Covic,redCards,0.0
+401885027,home,398005,Patrice Covic,subIns,0.0
+401885027,home,398005,Patrice Covic,yellowCards,0.0
+401885027,home,398005,Patrice Covic,goalsConceded,0.0
+401885027,home,398005,Patrice Covic,shotsFaced,0.0
+401885027,home,398005,Patrice Covic,goalAssists,0.0
+401885027,home,398005,Patrice Covic,offsides,0.0
+401885027,home,398005,Patrice Covic,shotsOnTarget,1.0
+401885027,home,398005,Patrice Covic,totalGoals,1.0
+401885027,home,398005,Patrice Covic,totalShots,1.0
+401885027,home,361085,Kennedy Okpala,appearances,0.0
+401885027,home,361085,Kennedy Okpala,foulsCommitted,0.0
+401885027,home,361085,Kennedy Okpala,foulsSuffered,0.0
+401885027,home,361085,Kennedy Okpala,ownGoals,0.0
+401885027,home,361085,Kennedy Okpala,redCards,0.0
+401885027,home,361085,Kennedy Okpala,subIns,0.0
+401885027,home,361085,Kennedy Okpala,yellowCards,0.0
+401885027,home,361085,Kennedy Okpala,goalsConceded,0.0
+401885027,home,361085,Kennedy Okpala,shotsFaced,0.0
+401885027,home,361085,Kennedy Okpala,goalAssists,0.0
+401885027,home,361085,Kennedy Okpala,offsides,0.0
+401885027,home,361085,Kennedy Okpala,shotsOnTarget,0.0
+401885027,home,361085,Kennedy Okpala,totalGoals,0.0
+401885027,home,361085,Kennedy Okpala,totalShots,0.0
+401885027,home,272696,Nils Froling,appearances,0.0
+401885027,home,272696,Nils Froling,foulsCommitted,0.0
+401885027,home,272696,Nils Froling,foulsSuffered,0.0
+401885027,home,272696,Nils Froling,ownGoals,0.0
+401885027,home,272696,Nils Froling,redCards,0.0
+401885027,home,272696,Nils Froling,subIns,0.0
+401885027,home,272696,Nils Froling,yellowCards,0.0
+401885027,home,272696,Nils Froling,goalsConceded,0.0
+401885027,home,272696,Nils Froling,shotsFaced,0.0
+401885027,home,272696,Nils Froling,goalAssists,0.0
+401885027,home,272696,Nils Froling,offsides,0.0
+401885027,home,272696,Nils Froling,shotsOnTarget,0.0
+401885027,home,272696,Nils Froling,totalGoals,0.0
+401885027,home,272696,Nils Froling,totalShots,0.0
+401885027,home,212480,Lukas Boeder,appearances,1.0
+401885027,home,212480,Lukas Boeder,foulsCommitted,0.0
+401885027,home,212480,Lukas Boeder,foulsSuffered,0.0
+401885027,home,212480,Lukas Boeder,ownGoals,0.0
+401885027,home,212480,Lukas Boeder,redCards,0.0
+401885027,home,212480,Lukas Boeder,subIns,1.0
+401885027,home,212480,Lukas Boeder,yellowCards,0.0
+401885027,home,212480,Lukas Boeder,goalsConceded,0.0
+401885027,home,212480,Lukas Boeder,shotsFaced,0.0
+401885027,home,212480,Lukas Boeder,goalAssists,0.0
+401885027,home,212480,Lukas Boeder,offsides,0.0
+401885027,home,212480,Lukas Boeder,shotsOnTarget,0.0
+401885027,home,212480,Lukas Boeder,totalGoals,0.0
+401885027,home,212480,Lukas Boeder,totalShots,0.0
+401885027,home,5335082,Aaron Riedel,appearances,0.0
+401885027,home,5335082,Aaron Riedel,foulsCommitted,0.0
+401885027,home,5335082,Aaron Riedel,foulsSuffered,0.0
+401885027,home,5335082,Aaron Riedel,ownGoals,0.0
+401885027,home,5335082,Aaron Riedel,redCards,0.0
+401885027,home,5335082,Aaron Riedel,subIns,0.0
+401885027,home,5335082,Aaron Riedel,yellowCards,0.0
+401885027,home,5335082,Aaron Riedel,goalsConceded,0.0
+401885027,home,5335082,Aaron Riedel,shotsFaced,0.0
+401885027,home,5335082,Aaron Riedel,goalAssists,0.0
+401885027,home,5335082,Aaron Riedel,offsides,0.0
+401885027,home,5335082,Aaron Riedel,shotsOnTarget,0.0
+401885027,home,5335082,Aaron Riedel,totalGoals,0.0
+401885027,home,5335082,Aaron Riedel,totalShots,0.0
+401885027,home,290400,Tim Schreiber,appearances,0.0
+401885027,home,290400,Tim Schreiber,foulsCommitted,0.0
+401885027,home,290400,Tim Schreiber,foulsSuffered,0.0
+401885027,home,290400,Tim Schreiber,ownGoals,0.0
+401885027,home,290400,Tim Schreiber,redCards,0.0
+401885027,home,290400,Tim Schreiber,subIns,0.0
+401885027,home,290400,Tim Schreiber,yellowCards,0.0
+401885027,home,290400,Tim Schreiber,goalsConceded,0.0
+401885027,home,290400,Tim Schreiber,saves,0.0
+401885027,home,290400,Tim Schreiber,shotsFaced,0.0
+401885027,home,290400,Tim Schreiber,goalAssists,0.0
+401885027,home,290400,Tim Schreiber,shotsOnTarget,0.0
+401885027,home,290400,Tim Schreiber,totalGoals,0.0
+401885027,home,290400,Tim Schreiber,totalShots,0.0
+401885027,home,406449,Kaan Inanoglu,appearances,1.0
+401885027,home,406449,Kaan Inanoglu,foulsCommitted,0.0
+401885027,home,406449,Kaan Inanoglu,foulsSuffered,0.0
+401885027,home,406449,Kaan Inanoglu,ownGoals,0.0
+401885027,home,406449,Kaan Inanoglu,redCards,0.0
+401885027,home,406449,Kaan Inanoglu,subIns,1.0
+401885027,home,406449,Kaan Inanoglu,yellowCards,0.0
+401885027,home,406449,Kaan Inanoglu,goalsConceded,0.0
+401885027,home,406449,Kaan Inanoglu,shotsFaced,0.0
+401885027,home,406449,Kaan Inanoglu,goalAssists,0.0
+401885027,home,406449,Kaan Inanoglu,offsides,0.0
+401885027,home,406449,Kaan Inanoglu,shotsOnTarget,0.0
+401885027,home,406449,Kaan Inanoglu,totalGoals,0.0
+401885027,home,406449,Kaan Inanoglu,totalShots,0.0
+401885027,home,287716,Christoph Daferner,appearances,1.0
+401885027,home,287716,Christoph Daferner,foulsCommitted,1.0
+401885027,home,287716,Christoph Daferner,foulsSuffered,0.0
+401885027,home,287716,Christoph Daferner,ownGoals,0.0
+401885027,home,287716,Christoph Daferner,redCards,0.0
+401885027,home,287716,Christoph Daferner,subIns,1.0
+401885027,home,287716,Christoph Daferner,yellowCards,0.0
+401885027,home,287716,Christoph Daferner,goalsConceded,0.0
+401885027,home,287716,Christoph Daferner,shotsFaced,0.0
+401885027,home,287716,Christoph Daferner,goalAssists,1.0
+401885027,home,287716,Christoph Daferner,offsides,1.0
+401885027,home,287716,Christoph Daferner,shotsOnTarget,2.0
+401885027,home,287716,Christoph Daferner,totalGoals,0.0
+401885027,home,287716,Christoph Daferner,totalShots,3.0
+401885027,home,324612,Jakob Lemmer,appearances,1.0
+401885027,home,324612,Jakob Lemmer,foulsCommitted,0.0
+401885027,home,324612,Jakob Lemmer,foulsSuffered,1.0
+401885027,home,324612,Jakob Lemmer,ownGoals,0.0
+401885027,home,324612,Jakob Lemmer,redCards,0.0
+401885027,home,324612,Jakob Lemmer,subIns,1.0
+401885027,home,324612,Jakob Lemmer,yellowCards,0.0
+401885027,home,324612,Jakob Lemmer,goalsConceded,0.0
+401885027,home,324612,Jakob Lemmer,shotsFaced,0.0
+401885027,home,324612,Jakob Lemmer,goalAssists,0.0
+401885027,home,324612,Jakob Lemmer,offsides,0.0
+401885027,home,324612,Jakob Lemmer,shotsOnTarget,1.0
+401885027,home,324612,Jakob Lemmer,totalGoals,1.0
+401885027,home,324612,Jakob Lemmer,totalShots,1.0
+401885027,home,250896,Ahmet Muhamedbegovic,appearances,1.0
+401885027,home,250896,Ahmet Muhamedbegovic,foulsCommitted,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,foulsSuffered,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,ownGoals,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,redCards,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,subIns,1.0
+401885027,home,250896,Ahmet Muhamedbegovic,yellowCards,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,goalsConceded,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,shotsFaced,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,goalAssists,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,offsides,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,shotsOnTarget,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,totalGoals,0.0
+401885027,home,250896,Ahmet Muhamedbegovic,totalShots,1.0
+401885027,away,304903,Marcel Lotka,appearances,1.0
+401885027,away,304903,Marcel Lotka,foulsCommitted,0.0
+401885027,away,304903,Marcel Lotka,foulsSuffered,0.0
+401885027,away,304903,Marcel Lotka,ownGoals,0.0
+401885027,away,304903,Marcel Lotka,redCards,0.0
+401885027,away,304903,Marcel Lotka,subIns,0.0
+401885027,away,304903,Marcel Lotka,yellowCards,0.0
+401885027,away,304903,Marcel Lotka,goalsConceded,3.0
+401885027,away,304903,Marcel Lotka,saves,4.0
+401885027,away,304903,Marcel Lotka,shotsFaced,0.0
+401885027,away,304903,Marcel Lotka,goalAssists,0.0
+401885027,away,304903,Marcel Lotka,shotsOnTarget,0.0
+401885027,away,304903,Marcel Lotka,totalGoals,0.0
+401885027,away,304903,Marcel Lotka,totalShots,0.0
+401885027,away,291908,Ryan Malone,appearances,1.0
+401885027,away,291908,Ryan Malone,foulsCommitted,0.0
+401885027,away,291908,Ryan Malone,foulsSuffered,1.0
+401885027,away,291908,Ryan Malone,ownGoals,0.0
+401885027,away,291908,Ryan Malone,redCards,0.0
+401885027,away,291908,Ryan Malone,subIns,0.0
+401885027,away,291908,Ryan Malone,yellowCards,0.0
+401885027,away,291908,Ryan Malone,goalsConceded,3.0
+401885027,away,291908,Ryan Malone,shotsFaced,0.0
+401885027,away,291908,Ryan Malone,goalAssists,0.0
+401885027,away,291908,Ryan Malone,offsides,0.0
+401885027,away,291908,Ryan Malone,shotsOnTarget,0.0
+401885027,away,291908,Ryan Malone,totalGoals,0.0
+401885027,away,291908,Ryan Malone,totalShots,0.0
+401885027,away,404775,Fousseny Doumbia,appearances,1.0
+401885027,away,404775,Fousseny Doumbia,foulsCommitted,2.0
+401885027,away,404775,Fousseny Doumbia,foulsSuffered,0.0
+401885027,away,404775,Fousseny Doumbia,ownGoals,0.0
+401885027,away,404775,Fousseny Doumbia,redCards,0.0
+401885027,away,404775,Fousseny Doumbia,subIns,0.0
+401885027,away,404775,Fousseny Doumbia,yellowCards,1.0
+401885027,away,404775,Fousseny Doumbia,goalsConceded,2.0
+401885027,away,404775,Fousseny Doumbia,shotsFaced,0.0
+401885027,away,404775,Fousseny Doumbia,goalAssists,0.0
+401885027,away,404775,Fousseny Doumbia,offsides,0.0
+401885027,away,404775,Fousseny Doumbia,shotsOnTarget,1.0
+401885027,away,404775,Fousseny Doumbia,totalGoals,0.0
+401885027,away,404775,Fousseny Doumbia,totalShots,1.0
+401885027,away,373993,King Manu,appearances,1.0
+401885027,away,373993,King Manu,foulsCommitted,1.0
+401885027,away,373993,King Manu,foulsSuffered,1.0
+401885027,away,373993,King Manu,ownGoals,0.0
+401885027,away,373993,King Manu,redCards,0.0
+401885027,away,373993,King Manu,subIns,0.0
+401885027,away,373993,King Manu,yellowCards,0.0
+401885027,away,373993,King Manu,goalsConceded,3.0
+401885027,away,373993,King Manu,shotsFaced,0.0
+401885027,away,373993,King Manu,goalAssists,0.0
+401885027,away,373993,King Manu,offsides,0.0
+401885027,away,373993,King Manu,shotsOnTarget,0.0
+401885027,away,373993,King Manu,totalGoals,0.0
+401885027,away,373993,King Manu,totalShots,0.0
+401885027,away,157560,Leonardo Bittencourt,appearances,1.0
+401885027,away,157560,Leonardo Bittencourt,foulsCommitted,1.0
+401885027,away,157560,Leonardo Bittencourt,foulsSuffered,3.0
+401885027,away,157560,Leonardo Bittencourt,ownGoals,0.0
+401885027,away,157560,Leonardo Bittencourt,redCards,0.0
+401885027,away,157560,Leonardo Bittencourt,subIns,0.0
+401885027,away,157560,Leonardo Bittencourt,yellowCards,0.0
+401885027,away,157560,Leonardo Bittencourt,goalsConceded,3.0
+401885027,away,157560,Leonardo Bittencourt,shotsFaced,0.0
+401885027,away,157560,Leonardo Bittencourt,goalAssists,0.0
+401885027,away,157560,Leonardo Bittencourt,offsides,0.0
+401885027,away,157560,Leonardo Bittencourt,shotsOnTarget,0.0
+401885027,away,157560,Leonardo Bittencourt,totalGoals,0.0
+401885027,away,157560,Leonardo Bittencourt,totalShots,0.0
+401885027,away,398040,Lukas Michelbrink,appearances,1.0
+401885027,away,398040,Lukas Michelbrink,foulsCommitted,0.0
+401885027,away,398040,Lukas Michelbrink,foulsSuffered,0.0
+401885027,away,398040,Lukas Michelbrink,ownGoals,0.0
+401885027,away,398040,Lukas Michelbrink,redCards,0.0
+401885027,away,398040,Lukas Michelbrink,subIns,0.0
+401885027,away,398040,Lukas Michelbrink,yellowCards,0.0
+401885027,away,398040,Lukas Michelbrink,goalsConceded,2.0
+401885027,away,398040,Lukas Michelbrink,shotsFaced,0.0
+401885027,away,398040,Lukas Michelbrink,goalAssists,0.0
+401885027,away,398040,Lukas Michelbrink,offsides,0.0
+401885027,away,398040,Lukas Michelbrink,shotsOnTarget,0.0
+401885027,away,398040,Lukas Michelbrink,totalGoals,0.0
+401885027,away,398040,Lukas Michelbrink,totalShots,1.0
+401885027,away,291736,Christian Kinsombi,appearances,1.0
+401885027,away,291736,Christian Kinsombi,foulsCommitted,0.0
+401885027,away,291736,Christian Kinsombi,foulsSuffered,1.0
+401885027,away,291736,Christian Kinsombi,ownGoals,0.0
+401885027,away,291736,Christian Kinsombi,redCards,0.0
+401885027,away,291736,Christian Kinsombi,subIns,0.0
+401885027,away,291736,Christian Kinsombi,yellowCards,0.0
+401885027,away,291736,Christian Kinsombi,goalsConceded,3.0
+401885027,away,291736,Christian Kinsombi,shotsFaced,0.0
+401885027,away,291736,Christian Kinsombi,goalAssists,0.0
+401885027,away,291736,Christian Kinsombi,offsides,0.0
+401885027,away,291736,Christian Kinsombi,shotsOnTarget,0.0
+401885027,away,291736,Christian Kinsombi,totalGoals,0.0
+401885027,away,291736,Christian Kinsombi,totalShots,1.0
+401885027,away,306061,Henry Rorig,appearances,1.0
+401885027,away,306061,Henry Rorig,foulsCommitted,3.0
+401885027,away,306061,Henry Rorig,foulsSuffered,0.0
+401885027,away,306061,Henry Rorig,ownGoals,0.0
+401885027,away,306061,Henry Rorig,redCards,0.0
+401885027,away,306061,Henry Rorig,subIns,0.0
+401885027,away,306061,Henry Rorig,yellowCards,0.0
+401885027,away,306061,Henry Rorig,goalsConceded,3.0
+401885027,away,306061,Henry Rorig,shotsFaced,0.0
+401885027,away,306061,Henry Rorig,goalAssists,0.0
+401885027,away,306061,Henry Rorig,offsides,0.0
+401885027,away,306061,Henry Rorig,shotsOnTarget,0.0
+401885027,away,306061,Henry Rorig,totalGoals,0.0
+401885027,away,306061,Henry Rorig,totalShots,0.0
+401885027,away,386460,Dmytro Bohdanov,appearances,1.0
+401885027,away,386460,Dmytro Bohdanov,foulsCommitted,1.0
+401885027,away,386460,Dmytro Bohdanov,foulsSuffered,1.0
+401885027,away,386460,Dmytro Bohdanov,ownGoals,0.0
+401885027,away,386460,Dmytro Bohdanov,redCards,0.0
+401885027,away,386460,Dmytro Bohdanov,subIns,0.0
+401885027,away,386460,Dmytro Bohdanov,yellowCards,0.0
+401885027,away,386460,Dmytro Bohdanov,goalsConceded,2.0
+401885027,away,386460,Dmytro Bohdanov,shotsFaced,0.0
+401885027,away,386460,Dmytro Bohdanov,goalAssists,0.0
+401885027,away,386460,Dmytro Bohdanov,offsides,0.0
+401885027,away,386460,Dmytro Bohdanov,shotsOnTarget,1.0
+401885027,away,386460,Dmytro Bohdanov,totalGoals,0.0
+401885027,away,386460,Dmytro Bohdanov,totalShots,1.0
+401885027,away,304045,Justin Butler,appearances,1.0
+401885027,away,304045,Justin Butler,foulsCommitted,1.0
+401885027,away,304045,Justin Butler,foulsSuffered,1.0
+401885027,away,304045,Justin Butler,ownGoals,0.0
+401885027,away,304045,Justin Butler,redCards,0.0
+401885027,away,304045,Justin Butler,subIns,0.0
+401885027,away,304045,Justin Butler,yellowCards,1.0
+401885027,away,304045,Justin Butler,goalsConceded,3.0
+401885027,away,304045,Justin Butler,shotsFaced,0.0
+401885027,away,304045,Justin Butler,goalAssists,0.0
+401885027,away,304045,Justin Butler,offsides,0.0
+401885027,away,304045,Justin Butler,shotsOnTarget,1.0
+401885027,away,304045,Justin Butler,totalGoals,0.0
+401885027,away,304045,Justin Butler,totalShots,3.0
+401885027,away,212474,Tolcay Cigerci,appearances,1.0
+401885027,away,212474,Tolcay Cigerci,foulsCommitted,1.0
+401885027,away,212474,Tolcay Cigerci,foulsSuffered,0.0
+401885027,away,212474,Tolcay Cigerci,ownGoals,0.0
+401885027,away,212474,Tolcay Cigerci,redCards,0.0
+401885027,away,212474,Tolcay Cigerci,subIns,0.0
+401885027,away,212474,Tolcay Cigerci,yellowCards,0.0
+401885027,away,212474,Tolcay Cigerci,goalsConceded,3.0
+401885027,away,212474,Tolcay Cigerci,shotsFaced,0.0
+401885027,away,212474,Tolcay Cigerci,goalAssists,0.0
+401885027,away,212474,Tolcay Cigerci,offsides,0.0
+401885027,away,212474,Tolcay Cigerci,shotsOnTarget,0.0
+401885027,away,212474,Tolcay Cigerci,totalGoals,0.0
+401885027,away,212474,Tolcay Cigerci,totalShots,2.0
+401885027,away,3108145,Aaron Reschke,appearances,1.0
+401885027,away,3108145,Aaron Reschke,foulsCommitted,0.0
+401885027,away,3108145,Aaron Reschke,foulsSuffered,0.0
+401885027,away,3108145,Aaron Reschke,ownGoals,0.0
+401885027,away,3108145,Aaron Reschke,redCards,0.0
+401885027,away,3108145,Aaron Reschke,subIns,1.0
+401885027,away,3108145,Aaron Reschke,yellowCards,0.0
+401885027,away,3108145,Aaron Reschke,goalsConceded,0.0
+401885027,away,3108145,Aaron Reschke,shotsFaced,0.0
+401885027,away,3108145,Aaron Reschke,goalAssists,0.0
+401885027,away,3108145,Aaron Reschke,offsides,0.0
+401885027,away,3108145,Aaron Reschke,shotsOnTarget,0.0
+401885027,away,3108145,Aaron Reschke,totalGoals,0.0
+401885027,away,3108145,Aaron Reschke,totalShots,0.0
+401885027,away,306723,Kevin Kratzsch,appearances,0.0
+401885027,away,306723,Kevin Kratzsch,foulsCommitted,0.0
+401885027,away,306723,Kevin Kratzsch,foulsSuffered,0.0
+401885027,away,306723,Kevin Kratzsch,ownGoals,0.0
+401885027,away,306723,Kevin Kratzsch,redCards,0.0
+401885027,away,306723,Kevin Kratzsch,subIns,0.0
+401885027,away,306723,Kevin Kratzsch,yellowCards,0.0
+401885027,away,306723,Kevin Kratzsch,goalsConceded,0.0
+401885027,away,306723,Kevin Kratzsch,saves,0.0
+401885027,away,306723,Kevin Kratzsch,shotsFaced,0.0
+401885027,away,306723,Kevin Kratzsch,goalAssists,0.0
+401885027,away,306723,Kevin Kratzsch,shotsOnTarget,0.0
+401885027,away,306723,Kevin Kratzsch,totalGoals,0.0
+401885027,away,306723,Kevin Kratzsch,totalShots,0.0
+401885027,away,5325994,Fabian Balg,appearances,1.0
+401885027,away,5325994,Fabian Balg,foulsCommitted,0.0
+401885027,away,5325994,Fabian Balg,foulsSuffered,0.0
+401885027,away,5325994,Fabian Balg,ownGoals,0.0
+401885027,away,5325994,Fabian Balg,redCards,0.0
+401885027,away,5325994,Fabian Balg,subIns,1.0
+401885027,away,5325994,Fabian Balg,yellowCards,0.0
+401885027,away,5325994,Fabian Balg,goalsConceded,0.0
+401885027,away,5325994,Fabian Balg,shotsFaced,0.0
+401885027,away,5325994,Fabian Balg,goalAssists,0.0
+401885027,away,5325994,Fabian Balg,offsides,0.0
+401885027,away,5325994,Fabian Balg,shotsOnTarget,0.0
+401885027,away,5325994,Fabian Balg,totalGoals,0.0
+401885027,away,5325994,Fabian Balg,totalShots,0.0
+401885027,away,289335,Tim Campulka,appearances,0.0
+401885027,away,289335,Tim Campulka,foulsCommitted,0.0
+401885027,away,289335,Tim Campulka,foulsSuffered,0.0
+401885027,away,289335,Tim Campulka,ownGoals,0.0
+401885027,away,289335,Tim Campulka,redCards,0.0
+401885027,away,289335,Tim Campulka,subIns,0.0
+401885027,away,289335,Tim Campulka,yellowCards,0.0
+401885027,away,289335,Tim Campulka,goalsConceded,0.0
+401885027,away,289335,Tim Campulka,shotsFaced,0.0
+401885027,away,289335,Tim Campulka,goalAssists,0.0
+401885027,away,289335,Tim Campulka,offsides,0.0
+401885027,away,289335,Tim Campulka,shotsOnTarget,0.0
+401885027,away,289335,Tim Campulka,totalGoals,0.0
+401885027,away,289335,Tim Campulka,totalShots,0.0
+401885027,away,207105,Axel Borgmann,appearances,1.0
+401885027,away,207105,Axel Borgmann,foulsCommitted,0.0
+401885027,away,207105,Axel Borgmann,foulsSuffered,0.0
+401885027,away,207105,Axel Borgmann,ownGoals,0.0
+401885027,away,207105,Axel Borgmann,redCards,0.0
+401885027,away,207105,Axel Borgmann,subIns,1.0
+401885027,away,207105,Axel Borgmann,yellowCards,0.0
+401885027,away,207105,Axel Borgmann,goalsConceded,1.0
+401885027,away,207105,Axel Borgmann,shotsFaced,0.0
+401885027,away,207105,Axel Borgmann,goalAssists,0.0
+401885027,away,207105,Axel Borgmann,offsides,0.0
+401885027,away,207105,Axel Borgmann,shotsOnTarget,1.0
+401885027,away,207105,Axel Borgmann,totalGoals,0.0
+401885027,away,207105,Axel Borgmann,totalShots,2.0
+401885027,away,269468,Dominik Pelivan,appearances,0.0
+401885027,away,269468,Dominik Pelivan,foulsCommitted,0.0
+401885027,away,269468,Dominik Pelivan,foulsSuffered,0.0
+401885027,away,269468,Dominik Pelivan,ownGoals,0.0
+401885027,away,269468,Dominik Pelivan,redCards,0.0
+401885027,away,269468,Dominik Pelivan,subIns,0.0
+401885027,away,269468,Dominik Pelivan,yellowCards,0.0
+401885027,away,269468,Dominik Pelivan,goalsConceded,0.0
+401885027,away,269468,Dominik Pelivan,shotsFaced,0.0
+401885027,away,269468,Dominik Pelivan,goalAssists,0.0
+401885027,away,269468,Dominik Pelivan,offsides,0.0
+401885027,away,269468,Dominik Pelivan,shotsOnTarget,0.0
+401885027,away,269468,Dominik Pelivan,totalGoals,0.0
+401885027,away,269468,Dominik Pelivan,totalShots,0.0
+401885027,away,406663,Jannis Boziaris,appearances,1.0
+401885027,away,406663,Jannis Boziaris,foulsCommitted,0.0
+401885027,away,406663,Jannis Boziaris,foulsSuffered,0.0
+401885027,away,406663,Jannis Boziaris,ownGoals,0.0
+401885027,away,406663,Jannis Boziaris,redCards,0.0
+401885027,away,406663,Jannis Boziaris,subIns,1.0
+401885027,away,406663,Jannis Boziaris,yellowCards,0.0
+401885027,away,406663,Jannis Boziaris,goalsConceded,1.0
+401885027,away,406663,Jannis Boziaris,shotsFaced,0.0
+401885027,away,406663,Jannis Boziaris,goalAssists,0.0
+401885027,away,406663,Jannis Boziaris,offsides,0.0
+401885027,away,406663,Jannis Boziaris,shotsOnTarget,0.0
+401885027,away,406663,Jannis Boziaris,totalGoals,0.0
+401885027,away,406663,Jannis Boziaris,totalShots,0.0
+401885027,away,387628,Moritz Hannemann,appearances,1.0
+401885027,away,387628,Moritz Hannemann,foulsCommitted,0.0
+401885027,away,387628,Moritz Hannemann,foulsSuffered,0.0
+401885027,away,387628,Moritz Hannemann,ownGoals,0.0
+401885027,away,387628,Moritz Hannemann,redCards,0.0
+401885027,away,387628,Moritz Hannemann,subIns,1.0
+401885027,away,387628,Moritz Hannemann,yellowCards,0.0
+401885027,away,387628,Moritz Hannemann,goalsConceded,1.0
+401885027,away,387628,Moritz Hannemann,shotsFaced,0.0
+401885027,away,387628,Moritz Hannemann,goalAssists,0.0
+401885027,away,387628,Moritz Hannemann,offsides,0.0
+401885027,away,387628,Moritz Hannemann,shotsOnTarget,0.0
+401885027,away,387628,Moritz Hannemann,totalGoals,0.0
+401885027,away,387628,Moritz Hannemann,totalShots,1.0
+401885027,away,174617,Jonas Hofmann,appearances,0.0
+401885027,away,174617,Jonas Hofmann,foulsCommitted,0.0
+401885027,away,174617,Jonas Hofmann,foulsSuffered,0.0
+401885027,away,174617,Jonas Hofmann,ownGoals,0.0
+401885027,away,174617,Jonas Hofmann,redCards,0.0
+401885027,away,174617,Jonas Hofmann,subIns,0.0
+401885027,away,174617,Jonas Hofmann,yellowCards,0.0
+401885027,away,174617,Jonas Hofmann,goalsConceded,0.0
+401885027,away,174617,Jonas Hofmann,shotsFaced,0.0
+401885027,away,174617,Jonas Hofmann,goalAssists,0.0
+401885027,away,174617,Jonas Hofmann,offsides,0.0
+401885027,away,174617,Jonas Hofmann,shotsOnTarget,0.0
+401885027,away,174617,Jonas Hofmann,totalGoals,0.0
+401885027,away,174617,Jonas Hofmann,totalShots,0.0
+401883301,home,239387,Caro,appearances,1.0
+401883301,home,239387,Caro,foulsCommitted,0.0
+401883301,home,239387,Caro,foulsSuffered,0.0
+401883301,home,239387,Caro,ownGoals,0.0
+401883301,home,239387,Caro,redCards,0.0
+401883301,home,239387,Caro,subIns,0.0
+401883301,home,239387,Caro,yellowCards,0.0
+401883301,home,239387,Caro,goalsConceded,0.0
+401883301,home,239387,Caro,saves,2.0
+401883301,home,239387,Caro,shotsFaced,0.0
+401883301,home,239387,Caro,goalAssists,0.0
+401883301,home,239387,Caro,shotsOnTarget,0.0
+401883301,home,239387,Caro,totalGoals,0.0
+401883301,home,239387,Caro,totalShots,0.0
+401883301,home,367729,Juanma Herzog,appearances,1.0
+401883301,home,367729,Juanma Herzog,foulsCommitted,1.0
+401883301,home,367729,Juanma Herzog,foulsSuffered,0.0
+401883301,home,367729,Juanma Herzog,ownGoals,0.0
+401883301,home,367729,Juanma Herzog,redCards,0.0
+401883301,home,367729,Juanma Herzog,subIns,0.0
+401883301,home,367729,Juanma Herzog,yellowCards,0.0
+401883301,home,367729,Juanma Herzog,goalsConceded,1.0
+401883301,home,367729,Juanma Herzog,shotsFaced,0.0
+401883301,home,367729,Juanma Herzog,goalAssists,0.0
+401883301,home,367729,Juanma Herzog,offsides,0.0
+401883301,home,367729,Juanma Herzog,shotsOnTarget,0.0
+401883301,home,367729,Juanma Herzog,totalGoals,0.0
+401883301,home,367729,Juanma Herzog,totalShots,1.0
+401883301,home,121611,Álex Suárez,appearances,1.0
+401883301,home,121611,Álex Suárez,foulsCommitted,0.0
+401883301,home,121611,Álex Suárez,foulsSuffered,4.0
+401883301,home,121611,Álex Suárez,ownGoals,0.0
+401883301,home,121611,Álex Suárez,redCards,0.0
+401883301,home,121611,Álex Suárez,subIns,0.0
+401883301,home,121611,Álex Suárez,yellowCards,0.0
+401883301,home,121611,Álex Suárez,goalsConceded,1.0
+401883301,home,121611,Álex Suárez,shotsFaced,0.0
+401883301,home,121611,Álex Suárez,goalAssists,0.0
+401883301,home,121611,Álex Suárez,offsides,0.0
+401883301,home,121611,Álex Suárez,shotsOnTarget,0.0
+401883301,home,121611,Álex Suárez,totalGoals,0.0
+401883301,home,121611,Álex Suárez,totalShots,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,appearances,1.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,foulsCommitted,1.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,foulsSuffered,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,ownGoals,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,redCards,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,subIns,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,yellowCards,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,goalsConceded,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,shotsFaced,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,goalAssists,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,offsides,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,shotsOnTarget,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,totalGoals,0.0
+401883301,home,3144268,Adrián Rodríguez Del Rosario,totalShots,0.0
+401883301,home,307916,Marvin,appearances,1.0
+401883301,home,307916,Marvin,foulsCommitted,1.0
+401883301,home,307916,Marvin,foulsSuffered,2.0
+401883301,home,307916,Marvin,ownGoals,0.0
+401883301,home,307916,Marvin,redCards,0.0
+401883301,home,307916,Marvin,subIns,0.0
+401883301,home,307916,Marvin,yellowCards,1.0
+401883301,home,307916,Marvin,goalsConceded,1.0
+401883301,home,307916,Marvin,shotsFaced,0.0
+401883301,home,307916,Marvin,goalAssists,0.0
+401883301,home,307916,Marvin,offsides,0.0
+401883301,home,307916,Marvin,shotsOnTarget,0.0
+401883301,home,307916,Marvin,totalGoals,0.0
+401883301,home,307916,Marvin,totalShots,0.0
+401883301,home,288936,Kirian Rodríguez,appearances,1.0
+401883301,home,288936,Kirian Rodríguez,foulsCommitted,0.0
+401883301,home,288936,Kirian Rodríguez,foulsSuffered,1.0
+401883301,home,288936,Kirian Rodríguez,ownGoals,0.0
+401883301,home,288936,Kirian Rodríguez,redCards,0.0
+401883301,home,288936,Kirian Rodríguez,subIns,0.0
+401883301,home,288936,Kirian Rodríguez,yellowCards,0.0
+401883301,home,288936,Kirian Rodríguez,goalsConceded,1.0
+401883301,home,288936,Kirian Rodríguez,shotsFaced,0.0
+401883301,home,288936,Kirian Rodríguez,goalAssists,0.0
+401883301,home,288936,Kirian Rodríguez,offsides,0.0
+401883301,home,288936,Kirian Rodríguez,shotsOnTarget,0.0
+401883301,home,288936,Kirian Rodríguez,totalGoals,0.0
+401883301,home,288936,Kirian Rodríguez,totalShots,1.0
+401883301,home,272870,Enzo Loiodice,appearances,1.0
+401883301,home,272870,Enzo Loiodice,foulsCommitted,2.0
+401883301,home,272870,Enzo Loiodice,foulsSuffered,0.0
+401883301,home,272870,Enzo Loiodice,ownGoals,0.0
+401883301,home,272870,Enzo Loiodice,redCards,0.0
+401883301,home,272870,Enzo Loiodice,subIns,0.0
+401883301,home,272870,Enzo Loiodice,yellowCards,0.0
+401883301,home,272870,Enzo Loiodice,goalsConceded,0.0
+401883301,home,272870,Enzo Loiodice,shotsFaced,0.0
+401883301,home,272870,Enzo Loiodice,goalAssists,0.0
+401883301,home,272870,Enzo Loiodice,offsides,0.0
+401883301,home,272870,Enzo Loiodice,shotsOnTarget,0.0
+401883301,home,272870,Enzo Loiodice,totalGoals,0.0
+401883301,home,272870,Enzo Loiodice,totalShots,0.0
+401883301,home,325873,Ale García,appearances,1.0
+401883301,home,325873,Ale García,foulsCommitted,1.0
+401883301,home,325873,Ale García,foulsSuffered,3.0
+401883301,home,325873,Ale García,ownGoals,0.0
+401883301,home,325873,Ale García,redCards,0.0
+401883301,home,325873,Ale García,subIns,0.0
+401883301,home,325873,Ale García,yellowCards,0.0
+401883301,home,325873,Ale García,goalsConceded,0.0
+401883301,home,325873,Ale García,shotsFaced,0.0
+401883301,home,325873,Ale García,goalAssists,0.0
+401883301,home,325873,Ale García,offsides,0.0
+401883301,home,325873,Ale García,shotsOnTarget,0.0
+401883301,home,325873,Ale García,totalGoals,0.0
+401883301,home,325873,Ale García,totalShots,2.0
+401883301,home,280489,Iván Jaime,appearances,1.0
+401883301,home,280489,Iván Jaime,foulsCommitted,0.0
+401883301,home,280489,Iván Jaime,foulsSuffered,4.0
+401883301,home,280489,Iván Jaime,ownGoals,0.0
+401883301,home,280489,Iván Jaime,redCards,0.0
+401883301,home,280489,Iván Jaime,subIns,0.0
+401883301,home,280489,Iván Jaime,yellowCards,0.0
+401883301,home,280489,Iván Jaime,goalsConceded,1.0
+401883301,home,280489,Iván Jaime,shotsFaced,0.0
+401883301,home,280489,Iván Jaime,goalAssists,0.0
+401883301,home,280489,Iván Jaime,offsides,0.0
+401883301,home,280489,Iván Jaime,shotsOnTarget,1.0
+401883301,home,280489,Iván Jaime,totalGoals,0.0
+401883301,home,280489,Iván Jaime,totalShots,4.0
+401883301,home,292774,Manu Fuster,appearances,1.0
+401883301,home,292774,Manu Fuster,foulsCommitted,0.0
+401883301,home,292774,Manu Fuster,foulsSuffered,2.0
+401883301,home,292774,Manu Fuster,ownGoals,0.0
+401883301,home,292774,Manu Fuster,redCards,0.0
+401883301,home,292774,Manu Fuster,subIns,0.0
+401883301,home,292774,Manu Fuster,yellowCards,0.0
+401883301,home,292774,Manu Fuster,goalsConceded,1.0
+401883301,home,292774,Manu Fuster,shotsFaced,0.0
+401883301,home,292774,Manu Fuster,goalAssists,0.0
+401883301,home,292774,Manu Fuster,offsides,0.0
+401883301,home,292774,Manu Fuster,shotsOnTarget,1.0
+401883301,home,292774,Manu Fuster,totalGoals,0.0
+401883301,home,292774,Manu Fuster,totalShots,1.0
+401883301,home,162453,Jesé,appearances,1.0
+401883301,home,162453,Jesé,foulsCommitted,1.0
+401883301,home,162453,Jesé,foulsSuffered,1.0
+401883301,home,162453,Jesé,ownGoals,0.0
+401883301,home,162453,Jesé,redCards,0.0
+401883301,home,162453,Jesé,subIns,0.0
+401883301,home,162453,Jesé,yellowCards,1.0
+401883301,home,162453,Jesé,goalsConceded,0.0
+401883301,home,162453,Jesé,shotsFaced,0.0
+401883301,home,162453,Jesé,goalAssists,0.0
+401883301,home,162453,Jesé,offsides,0.0
+401883301,home,162453,Jesé,shotsOnTarget,0.0
+401883301,home,162453,Jesé,totalGoals,0.0
+401883301,home,162453,Jesé,totalShots,1.0
+401883301,home,184759,Sergio Ruiz,appearances,0.0
+401883301,home,184759,Sergio Ruiz,foulsCommitted,0.0
+401883301,home,184759,Sergio Ruiz,foulsSuffered,0.0
+401883301,home,184759,Sergio Ruiz,ownGoals,0.0
+401883301,home,184759,Sergio Ruiz,redCards,0.0
+401883301,home,184759,Sergio Ruiz,subIns,0.0
+401883301,home,184759,Sergio Ruiz,yellowCards,0.0
+401883301,home,184759,Sergio Ruiz,goalsConceded,0.0
+401883301,home,184759,Sergio Ruiz,shotsFaced,0.0
+401883301,home,184759,Sergio Ruiz,goalAssists,0.0
+401883301,home,184759,Sergio Ruiz,offsides,0.0
+401883301,home,184759,Sergio Ruiz,shotsOnTarget,0.0
+401883301,home,184759,Sergio Ruiz,totalGoals,0.0
+401883301,home,184759,Sergio Ruiz,totalShots,0.0
+401883301,home,335952,Giovanni Bonfanti,appearances,0.0
+401883301,home,335952,Giovanni Bonfanti,foulsCommitted,0.0
+401883301,home,335952,Giovanni Bonfanti,foulsSuffered,0.0
+401883301,home,335952,Giovanni Bonfanti,ownGoals,0.0
+401883301,home,335952,Giovanni Bonfanti,redCards,0.0
+401883301,home,335952,Giovanni Bonfanti,subIns,0.0
+401883301,home,335952,Giovanni Bonfanti,yellowCards,0.0
+401883301,home,335952,Giovanni Bonfanti,goalsConceded,0.0
+401883301,home,335952,Giovanni Bonfanti,shotsFaced,0.0
+401883301,home,335952,Giovanni Bonfanti,goalAssists,0.0
+401883301,home,335952,Giovanni Bonfanti,offsides,0.0
+401883301,home,335952,Giovanni Bonfanti,shotsOnTarget,0.0
+401883301,home,335952,Giovanni Bonfanti,totalGoals,0.0
+401883301,home,335952,Giovanni Bonfanti,totalShots,0.0
+401883301,home,375799,Andrés Rodríguez,appearances,1.0
+401883301,home,375799,Andrés Rodríguez,foulsCommitted,0.0
+401883301,home,375799,Andrés Rodríguez,foulsSuffered,1.0
+401883301,home,375799,Andrés Rodríguez,ownGoals,0.0
+401883301,home,375799,Andrés Rodríguez,redCards,0.0
+401883301,home,375799,Andrés Rodríguez,subIns,1.0
+401883301,home,375799,Andrés Rodríguez,yellowCards,0.0
+401883301,home,375799,Andrés Rodríguez,goalsConceded,1.0
+401883301,home,375799,Andrés Rodríguez,shotsFaced,0.0
+401883301,home,375799,Andrés Rodríguez,goalAssists,1.0
+401883301,home,375799,Andrés Rodríguez,offsides,0.0
+401883301,home,375799,Andrés Rodríguez,shotsOnTarget,0.0
+401883301,home,375799,Andrés Rodríguez,totalGoals,0.0
+401883301,home,375799,Andrés Rodríguez,totalShots,3.0
+401883301,home,5333407,Jeredian José López Méndez,appearances,0.0
+401883301,home,5333407,Jeredian José López Méndez,foulsCommitted,0.0
+401883301,home,5333407,Jeredian José López Méndez,foulsSuffered,0.0
+401883301,home,5333407,Jeredian José López Méndez,ownGoals,0.0
+401883301,home,5333407,Jeredian José López Méndez,redCards,0.0
+401883301,home,5333407,Jeredian José López Méndez,subIns,0.0
+401883301,home,5333407,Jeredian José López Méndez,yellowCards,0.0
+401883301,home,5333407,Jeredian José López Méndez,goalsConceded,0.0
+401883301,home,5333407,Jeredian José López Méndez,shotsFaced,0.0
+401883301,home,5333407,Jeredian José López Méndez,goalAssists,0.0
+401883301,home,5333407,Jeredian José López Méndez,offsides,0.0
+401883301,home,5333407,Jeredian José López Méndez,shotsOnTarget,0.0
+401883301,home,5333407,Jeredian José López Méndez,totalGoals,0.0
+401883301,home,5333407,Jeredian José López Méndez,totalShots,0.0
+401883301,home,387901,Mateo Acimovic,appearances,1.0
+401883301,home,387901,Mateo Acimovic,foulsCommitted,0.0
+401883301,home,387901,Mateo Acimovic,foulsSuffered,0.0
+401883301,home,387901,Mateo Acimovic,ownGoals,0.0
+401883301,home,387901,Mateo Acimovic,redCards,0.0
+401883301,home,387901,Mateo Acimovic,subIns,1.0
+401883301,home,387901,Mateo Acimovic,yellowCards,0.0
+401883301,home,387901,Mateo Acimovic,goalsConceded,1.0
+401883301,home,387901,Mateo Acimovic,shotsFaced,0.0
+401883301,home,387901,Mateo Acimovic,goalAssists,0.0
+401883301,home,387901,Mateo Acimovic,offsides,0.0
+401883301,home,387901,Mateo Acimovic,shotsOnTarget,0.0
+401883301,home,387901,Mateo Acimovic,totalGoals,0.0
+401883301,home,387901,Mateo Acimovic,totalShots,0.0
+401883301,home,241461,Elias Romero,appearances,1.0
+401883301,home,241461,Elias Romero,foulsCommitted,1.0
+401883301,home,241461,Elias Romero,foulsSuffered,0.0
+401883301,home,241461,Elias Romero,ownGoals,0.0
+401883301,home,241461,Elias Romero,redCards,0.0
+401883301,home,241461,Elias Romero,subIns,1.0
+401883301,home,241461,Elias Romero,yellowCards,0.0
+401883301,home,241461,Elias Romero,goalsConceded,1.0
+401883301,home,241461,Elias Romero,shotsFaced,0.0
+401883301,home,241461,Elias Romero,goalAssists,0.0
+401883301,home,241461,Elias Romero,offsides,0.0
+401883301,home,241461,Elias Romero,shotsOnTarget,0.0
+401883301,home,241461,Elias Romero,totalGoals,0.0
+401883301,home,241461,Elias Romero,totalShots,1.0
+401883301,home,256836,Nicholas Opoku,appearances,0.0
+401883301,home,256836,Nicholas Opoku,foulsCommitted,0.0
+401883301,home,256836,Nicholas Opoku,foulsSuffered,0.0
+401883301,home,256836,Nicholas Opoku,ownGoals,0.0
+401883301,home,256836,Nicholas Opoku,redCards,0.0
+401883301,home,256836,Nicholas Opoku,subIns,0.0
+401883301,home,256836,Nicholas Opoku,yellowCards,0.0
+401883301,home,256836,Nicholas Opoku,goalsConceded,0.0
+401883301,home,256836,Nicholas Opoku,shotsFaced,0.0
+401883301,home,256836,Nicholas Opoku,goalAssists,0.0
+401883301,home,256836,Nicholas Opoku,offsides,0.0
+401883301,home,256836,Nicholas Opoku,shotsOnTarget,0.0
+401883301,home,256836,Nicholas Opoku,totalGoals,0.0
+401883301,home,256836,Nicholas Opoku,totalShots,0.0
+401883301,home,367731,Iñaki González,appearances,0.0
+401883301,home,367731,Iñaki González,foulsCommitted,0.0
+401883301,home,367731,Iñaki González,foulsSuffered,0.0
+401883301,home,367731,Iñaki González,ownGoals,0.0
+401883301,home,367731,Iñaki González,redCards,0.0
+401883301,home,367731,Iñaki González,subIns,0.0
+401883301,home,367731,Iñaki González,yellowCards,0.0
+401883301,home,367731,Iñaki González,goalsConceded,0.0
+401883301,home,367731,Iñaki González,shotsFaced,0.0
+401883301,home,367731,Iñaki González,goalAssists,0.0
+401883301,home,367731,Iñaki González,offsides,0.0
+401883301,home,367731,Iñaki González,shotsOnTarget,0.0
+401883301,home,367731,Iñaki González,totalGoals,0.0
+401883301,home,367731,Iñaki González,totalShots,0.0
+401883301,home,165671,Jefté,appearances,1.0
+401883301,home,165671,Jefté,foulsCommitted,0.0
+401883301,home,165671,Jefté,foulsSuffered,0.0
+401883301,home,165671,Jefté,ownGoals,0.0
+401883301,home,165671,Jefté,redCards,0.0
+401883301,home,165671,Jefté,subIns,1.0
+401883301,home,165671,Jefté,yellowCards,0.0
+401883301,home,165671,Jefté,goalsConceded,1.0
+401883301,home,165671,Jefté,shotsFaced,0.0
+401883301,home,165671,Jefté,goalAssists,0.0
+401883301,home,165671,Jefté,offsides,0.0
+401883301,home,165671,Jefté,shotsOnTarget,2.0
+401883301,home,165671,Jefté,totalGoals,1.0
+401883301,home,165671,Jefté,totalShots,3.0
+401883301,home,379136,Aboubacar Bassinga,appearances,0.0
+401883301,home,379136,Aboubacar Bassinga,foulsCommitted,0.0
+401883301,home,379136,Aboubacar Bassinga,foulsSuffered,0.0
+401883301,home,379136,Aboubacar Bassinga,ownGoals,0.0
+401883301,home,379136,Aboubacar Bassinga,redCards,0.0
+401883301,home,379136,Aboubacar Bassinga,subIns,0.0
+401883301,home,379136,Aboubacar Bassinga,yellowCards,0.0
+401883301,home,379136,Aboubacar Bassinga,goalsConceded,0.0
+401883301,home,379136,Aboubacar Bassinga,shotsFaced,0.0
+401883301,home,379136,Aboubacar Bassinga,goalAssists,0.0
+401883301,home,379136,Aboubacar Bassinga,offsides,0.0
+401883301,home,379136,Aboubacar Bassinga,shotsOnTarget,0.0
+401883301,home,379136,Aboubacar Bassinga,totalGoals,0.0
+401883301,home,379136,Aboubacar Bassinga,totalShots,0.0
+401883301,home,414085,Iván Medina,appearances,0.0
+401883301,home,414085,Iván Medina,foulsCommitted,0.0
+401883301,home,414085,Iván Medina,foulsSuffered,0.0
+401883301,home,414085,Iván Medina,ownGoals,0.0
+401883301,home,414085,Iván Medina,redCards,0.0
+401883301,home,414085,Iván Medina,subIns,0.0
+401883301,home,414085,Iván Medina,yellowCards,0.0
+401883301,home,414085,Iván Medina,goalsConceded,0.0
+401883301,home,414085,Iván Medina,shotsFaced,0.0
+401883301,home,414085,Iván Medina,goalAssists,0.0
+401883301,home,414085,Iván Medina,offsides,0.0
+401883301,home,414085,Iván Medina,shotsOnTarget,0.0
+401883301,home,414085,Iván Medina,totalGoals,0.0
+401883301,home,414085,Iván Medina,totalShots,0.0
+401883301,home,406376,Adri Suárez,appearances,1.0
+401883301,home,406376,Adri Suárez,foulsCommitted,0.0
+401883301,home,406376,Adri Suárez,foulsSuffered,0.0
+401883301,home,406376,Adri Suárez,ownGoals,0.0
+401883301,home,406376,Adri Suárez,redCards,0.0
+401883301,home,406376,Adri Suárez,subIns,1.0
+401883301,home,406376,Adri Suárez,yellowCards,0.0
+401883301,home,406376,Adri Suárez,goalsConceded,1.0
+401883301,home,406376,Adri Suárez,saves,1.0
+401883301,home,406376,Adri Suárez,shotsFaced,0.0
+401883301,home,406376,Adri Suárez,goalAssists,0.0
+401883301,home,406376,Adri Suárez,shotsOnTarget,0.0
+401883301,home,406376,Adri Suárez,totalGoals,0.0
+401883301,home,406376,Adri Suárez,totalShots,0.0
+401883301,away,329669,Coke Carrillo,appearances,1.0
+401883301,away,329669,Coke Carrillo,foulsCommitted,0.0
+401883301,away,329669,Coke Carrillo,foulsSuffered,0.0
+401883301,away,329669,Coke Carrillo,ownGoals,0.0
+401883301,away,329669,Coke Carrillo,redCards,0.0
+401883301,away,329669,Coke Carrillo,subIns,0.0
+401883301,away,329669,Coke Carrillo,yellowCards,0.0
+401883301,away,329669,Coke Carrillo,goalsConceded,1.0
+401883301,away,329669,Coke Carrillo,saves,3.0
+401883301,away,329669,Coke Carrillo,shotsFaced,0.0
+401883301,away,329669,Coke Carrillo,goalAssists,0.0
+401883301,away,329669,Coke Carrillo,shotsOnTarget,0.0
+401883301,away,329669,Coke Carrillo,totalGoals,0.0
+401883301,away,329669,Coke Carrillo,totalShots,0.0
+401883301,away,3100794,Enrique Ribes,appearances,1.0
+401883301,away,3100794,Enrique Ribes,foulsCommitted,1.0
+401883301,away,3100794,Enrique Ribes,foulsSuffered,1.0
+401883301,away,3100794,Enrique Ribes,ownGoals,0.0
+401883301,away,3100794,Enrique Ribes,redCards,0.0
+401883301,away,3100794,Enrique Ribes,subIns,0.0
+401883301,away,3100794,Enrique Ribes,yellowCards,0.0
+401883301,away,3100794,Enrique Ribes,goalsConceded,1.0
+401883301,away,3100794,Enrique Ribes,shotsFaced,0.0
+401883301,away,3100794,Enrique Ribes,goalAssists,0.0
+401883301,away,3100794,Enrique Ribes,offsides,0.0
+401883301,away,3100794,Enrique Ribes,shotsOnTarget,0.0
+401883301,away,3100794,Enrique Ribes,totalGoals,0.0
+401883301,away,3100794,Enrique Ribes,totalShots,1.0
+401883301,away,308763,Joel Lopez Salguero,appearances,1.0
+401883301,away,308763,Joel Lopez Salguero,foulsCommitted,4.0
+401883301,away,308763,Joel Lopez Salguero,foulsSuffered,0.0
+401883301,away,308763,Joel Lopez Salguero,ownGoals,0.0
+401883301,away,308763,Joel Lopez Salguero,redCards,0.0
+401883301,away,308763,Joel Lopez Salguero,subIns,0.0
+401883301,away,308763,Joel Lopez Salguero,yellowCards,1.0
+401883301,away,308763,Joel Lopez Salguero,goalsConceded,1.0
+401883301,away,308763,Joel Lopez Salguero,shotsFaced,0.0
+401883301,away,308763,Joel Lopez Salguero,goalAssists,1.0
+401883301,away,308763,Joel Lopez Salguero,offsides,0.0
+401883301,away,308763,Joel Lopez Salguero,shotsOnTarget,0.0
+401883301,away,308763,Joel Lopez Salguero,totalGoals,0.0
+401883301,away,308763,Joel Lopez Salguero,totalShots,0.0
+401883301,away,421889,Anxo Rodríguez,appearances,1.0
+401883301,away,421889,Anxo Rodríguez,foulsCommitted,1.0
+401883301,away,421889,Anxo Rodríguez,foulsSuffered,0.0
+401883301,away,421889,Anxo Rodríguez,ownGoals,0.0
+401883301,away,421889,Anxo Rodríguez,redCards,0.0
+401883301,away,421889,Anxo Rodríguez,subIns,0.0
+401883301,away,421889,Anxo Rodríguez,yellowCards,0.0
+401883301,away,421889,Anxo Rodríguez,goalsConceded,0.0
+401883301,away,421889,Anxo Rodríguez,shotsFaced,0.0
+401883301,away,421889,Anxo Rodríguez,goalAssists,0.0
+401883301,away,421889,Anxo Rodríguez,offsides,0.0
+401883301,away,421889,Anxo Rodríguez,shotsOnTarget,0.0
+401883301,away,421889,Anxo Rodríguez,totalGoals,0.0
+401883301,away,421889,Anxo Rodríguez,totalShots,0.0
+401883301,away,374626,Adrià Capdevila,appearances,1.0
+401883301,away,374626,Adrià Capdevila,foulsCommitted,0.0
+401883301,away,374626,Adrià Capdevila,foulsSuffered,0.0
+401883301,away,374626,Adrià Capdevila,ownGoals,0.0
+401883301,away,374626,Adrià Capdevila,redCards,0.0
+401883301,away,374626,Adrià Capdevila,subIns,0.0
+401883301,away,374626,Adrià Capdevila,yellowCards,1.0
+401883301,away,374626,Adrià Capdevila,goalsConceded,0.0
+401883301,away,374626,Adrià Capdevila,shotsFaced,0.0
+401883301,away,374626,Adrià Capdevila,goalAssists,0.0
+401883301,away,374626,Adrià Capdevila,offsides,0.0
+401883301,away,374626,Adrià Capdevila,shotsOnTarget,0.0
+401883301,away,374626,Adrià Capdevila,totalGoals,0.0
+401883301,away,374626,Adrià Capdevila,totalShots,0.0
+401883301,away,414291,Pablo Meixús,appearances,1.0
+401883301,away,414291,Pablo Meixús,foulsCommitted,1.0
+401883301,away,414291,Pablo Meixús,foulsSuffered,0.0
+401883301,away,414291,Pablo Meixús,ownGoals,0.0
+401883301,away,414291,Pablo Meixús,redCards,0.0
+401883301,away,414291,Pablo Meixús,subIns,0.0
+401883301,away,414291,Pablo Meixús,yellowCards,0.0
+401883301,away,414291,Pablo Meixús,goalsConceded,0.0
+401883301,away,414291,Pablo Meixús,shotsFaced,0.0
+401883301,away,414291,Pablo Meixús,goalAssists,0.0
+401883301,away,414291,Pablo Meixús,offsides,0.0
+401883301,away,414291,Pablo Meixús,shotsOnTarget,0.0
+401883301,away,414291,Pablo Meixús,totalGoals,0.0
+401883301,away,414291,Pablo Meixús,totalShots,1.0
+401883301,away,333981,Jan Oliveras,appearances,1.0
+401883301,away,333981,Jan Oliveras,foulsCommitted,3.0
+401883301,away,333981,Jan Oliveras,foulsSuffered,0.0
+401883301,away,333981,Jan Oliveras,ownGoals,0.0
+401883301,away,333981,Jan Oliveras,redCards,0.0
+401883301,away,333981,Jan Oliveras,subIns,0.0
+401883301,away,333981,Jan Oliveras,yellowCards,1.0
+401883301,away,333981,Jan Oliveras,goalsConceded,0.0
+401883301,away,333981,Jan Oliveras,shotsFaced,0.0
+401883301,away,333981,Jan Oliveras,goalAssists,0.0
+401883301,away,333981,Jan Oliveras,offsides,0.0
+401883301,away,333981,Jan Oliveras,shotsOnTarget,0.0
+401883301,away,333981,Jan Oliveras,totalGoals,0.0
+401883301,away,333981,Jan Oliveras,totalShots,1.0
+401883301,away,3100792,Frank Germain Jonathan Miller,appearances,1.0
+401883301,away,3100792,Frank Germain Jonathan Miller,foulsCommitted,2.0
+401883301,away,3100792,Frank Germain Jonathan Miller,foulsSuffered,3.0
+401883301,away,3100792,Frank Germain Jonathan Miller,ownGoals,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,redCards,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,subIns,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,yellowCards,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,goalsConceded,1.0
+401883301,away,3100792,Frank Germain Jonathan Miller,shotsFaced,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,goalAssists,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,offsides,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,shotsOnTarget,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,totalGoals,0.0
+401883301,away,3100792,Frank Germain Jonathan Miller,totalShots,0.0
+401883301,away,367442,Alvaro Marin,appearances,1.0
+401883301,away,367442,Alvaro Marin,foulsCommitted,2.0
+401883301,away,367442,Alvaro Marin,foulsSuffered,1.0
+401883301,away,367442,Alvaro Marin,ownGoals,0.0
+401883301,away,367442,Alvaro Marin,redCards,0.0
+401883301,away,367442,Alvaro Marin,subIns,0.0
+401883301,away,367442,Alvaro Marin,yellowCards,0.0
+401883301,away,367442,Alvaro Marin,goalsConceded,0.0
+401883301,away,367442,Alvaro Marin,shotsFaced,0.0
+401883301,away,367442,Alvaro Marin,goalAssists,0.0
+401883301,away,367442,Alvaro Marin,offsides,0.0
+401883301,away,367442,Alvaro Marin,shotsOnTarget,1.0
+401883301,away,367442,Alvaro Marin,totalGoals,0.0
+401883301,away,367442,Alvaro Marin,totalShots,2.0
+401883301,away,415036,Ángel Arcos,appearances,1.0
+401883301,away,415036,Ángel Arcos,foulsCommitted,1.0
+401883301,away,415036,Ángel Arcos,foulsSuffered,1.0
+401883301,away,415036,Ángel Arcos,ownGoals,0.0
+401883301,away,415036,Ángel Arcos,redCards,0.0
+401883301,away,415036,Ángel Arcos,subIns,0.0
+401883301,away,415036,Ángel Arcos,yellowCards,0.0
+401883301,away,415036,Ángel Arcos,goalsConceded,1.0
+401883301,away,415036,Ángel Arcos,shotsFaced,0.0
+401883301,away,415036,Ángel Arcos,goalAssists,0.0
+401883301,away,415036,Ángel Arcos,offsides,0.0
+401883301,away,415036,Ángel Arcos,shotsOnTarget,1.0
+401883301,away,415036,Ángel Arcos,totalGoals,1.0
+401883301,away,415036,Ángel Arcos,totalShots,6.0
+401883301,away,386167,Aldrine Kibet,appearances,1.0
+401883301,away,386167,Aldrine Kibet,foulsCommitted,1.0
+401883301,away,386167,Aldrine Kibet,foulsSuffered,2.0
+401883301,away,386167,Aldrine Kibet,ownGoals,0.0
+401883301,away,386167,Aldrine Kibet,redCards,0.0
+401883301,away,386167,Aldrine Kibet,subIns,0.0
+401883301,away,386167,Aldrine Kibet,yellowCards,0.0
+401883301,away,386167,Aldrine Kibet,goalsConceded,1.0
+401883301,away,386167,Aldrine Kibet,shotsFaced,0.0
+401883301,away,386167,Aldrine Kibet,goalAssists,0.0
+401883301,away,386167,Aldrine Kibet,offsides,1.0
+401883301,away,386167,Aldrine Kibet,shotsOnTarget,2.0
+401883301,away,386167,Aldrine Kibet,totalGoals,0.0
+401883301,away,386167,Aldrine Kibet,totalShots,2.0
+401883301,away,330605,Stefan Bajcetic,appearances,1.0
+401883301,away,330605,Stefan Bajcetic,foulsCommitted,1.0
+401883301,away,330605,Stefan Bajcetic,foulsSuffered,0.0
+401883301,away,330605,Stefan Bajcetic,ownGoals,0.0
+401883301,away,330605,Stefan Bajcetic,redCards,0.0
+401883301,away,330605,Stefan Bajcetic,subIns,1.0
+401883301,away,330605,Stefan Bajcetic,yellowCards,0.0
+401883301,away,330605,Stefan Bajcetic,goalsConceded,1.0
+401883301,away,330605,Stefan Bajcetic,shotsFaced,0.0
+401883301,away,330605,Stefan Bajcetic,goalAssists,0.0
+401883301,away,330605,Stefan Bajcetic,offsides,0.0
+401883301,away,330605,Stefan Bajcetic,shotsOnTarget,0.0
+401883301,away,330605,Stefan Bajcetic,totalGoals,0.0
+401883301,away,330605,Stefan Bajcetic,totalShots,0.0
+401883301,away,3143478,David Sueiro Muiños,appearances,1.0
+401883301,away,3143478,David Sueiro Muiños,foulsCommitted,0.0
+401883301,away,3143478,David Sueiro Muiños,foulsSuffered,0.0
+401883301,away,3143478,David Sueiro Muiños,ownGoals,0.0
+401883301,away,3143478,David Sueiro Muiños,redCards,0.0
+401883301,away,3143478,David Sueiro Muiños,subIns,1.0
+401883301,away,3143478,David Sueiro Muiños,yellowCards,0.0
+401883301,away,3143478,David Sueiro Muiños,goalsConceded,1.0
+401883301,away,3143478,David Sueiro Muiños,shotsFaced,0.0
+401883301,away,3143478,David Sueiro Muiños,goalAssists,0.0
+401883301,away,3143478,David Sueiro Muiños,offsides,0.0
+401883301,away,3143478,David Sueiro Muiños,shotsOnTarget,0.0
+401883301,away,3143478,David Sueiro Muiños,totalGoals,0.0
+401883301,away,3143478,David Sueiro Muiños,totalShots,0.0
+401883301,away,376424,Marcos González,appearances,0.0
+401883301,away,376424,Marcos González,foulsCommitted,0.0
+401883301,away,376424,Marcos González,foulsSuffered,0.0
+401883301,away,376424,Marcos González,ownGoals,0.0
+401883301,away,376424,Marcos González,redCards,0.0
+401883301,away,376424,Marcos González,subIns,0.0
+401883301,away,376424,Marcos González,yellowCards,0.0
+401883301,away,376424,Marcos González,goalsConceded,0.0
+401883301,away,376424,Marcos González,saves,0.0
+401883301,away,376424,Marcos González,shotsFaced,0.0
+401883301,away,376424,Marcos González,goalAssists,0.0
+401883301,away,376424,Marcos González,shotsOnTarget,0.0
+401883301,away,376424,Marcos González,totalGoals,0.0
+401883301,away,376424,Marcos González,totalShots,0.0
+401883301,away,357201,Caio Albado Barone,appearances,0.0
+401883301,away,357201,Caio Albado Barone,foulsCommitted,0.0
+401883301,away,357201,Caio Albado Barone,foulsSuffered,0.0
+401883301,away,357201,Caio Albado Barone,ownGoals,0.0
+401883301,away,357201,Caio Albado Barone,redCards,0.0
+401883301,away,357201,Caio Albado Barone,subIns,0.0
+401883301,away,357201,Caio Albado Barone,yellowCards,0.0
+401883301,away,357201,Caio Albado Barone,goalsConceded,0.0
+401883301,away,357201,Caio Albado Barone,saves,0.0
+401883301,away,357201,Caio Albado Barone,shotsFaced,0.0
+401883301,away,357201,Caio Albado Barone,goalAssists,0.0
+401883301,away,357201,Caio Albado Barone,shotsOnTarget,0.0
+401883301,away,357201,Caio Albado Barone,totalGoals,0.0
+401883301,away,357201,Caio Albado Barone,totalShots,0.0
+401883301,away,3107949,Angel Davila Outerelo,appearances,0.0
+401883301,away,3107949,Angel Davila Outerelo,foulsCommitted,0.0
+401883301,away,3107949,Angel Davila Outerelo,foulsSuffered,0.0
+401883301,away,3107949,Angel Davila Outerelo,ownGoals,0.0
+401883301,away,3107949,Angel Davila Outerelo,redCards,0.0
+401883301,away,3107949,Angel Davila Outerelo,subIns,0.0
+401883301,away,3107949,Angel Davila Outerelo,yellowCards,0.0
+401883301,away,3107949,Angel Davila Outerelo,goalsConceded,0.0
+401883301,away,3107949,Angel Davila Outerelo,shotsFaced,0.0
+401883301,away,3107949,Angel Davila Outerelo,goalAssists,0.0
+401883301,away,3107949,Angel Davila Outerelo,offsides,0.0
+401883301,away,3107949,Angel Davila Outerelo,shotsOnTarget,0.0
+401883301,away,3107949,Angel Davila Outerelo,totalGoals,0.0
+401883301,away,3107949,Angel Davila Outerelo,totalShots,0.0
+401883301,away,194253,Hugo López,appearances,0.0
+401883301,away,194253,Hugo López,foulsCommitted,0.0
+401883301,away,194253,Hugo López,foulsSuffered,0.0
+401883301,away,194253,Hugo López,ownGoals,0.0
+401883301,away,194253,Hugo López,redCards,0.0
+401883301,away,194253,Hugo López,subIns,0.0
+401883301,away,194253,Hugo López,yellowCards,0.0
+401883301,away,194253,Hugo López,goalsConceded,0.0
+401883301,away,194253,Hugo López,shotsFaced,0.0
+401883301,away,194253,Hugo López,goalAssists,0.0
+401883301,away,194253,Hugo López,offsides,0.0
+401883301,away,194253,Hugo López,shotsOnTarget,0.0
+401883301,away,194253,Hugo López,totalGoals,0.0
+401883301,away,194253,Hugo López,totalShots,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,appearances,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,foulsCommitted,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,foulsSuffered,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,ownGoals,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,redCards,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,subIns,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,yellowCards,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,goalsConceded,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,shotsFaced,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,goalAssists,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,offsides,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,shotsOnTarget,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,totalGoals,0.0
+401883301,away,3100798,Noah Rodríguez Guallar,totalShots,0.0
+401883301,away,388287,Alexis Olmedo,appearances,1.0
+401883301,away,388287,Alexis Olmedo,foulsCommitted,2.0
+401883301,away,388287,Alexis Olmedo,foulsSuffered,0.0
+401883301,away,388287,Alexis Olmedo,ownGoals,0.0
+401883301,away,388287,Alexis Olmedo,redCards,0.0
+401883301,away,388287,Alexis Olmedo,subIns,1.0
+401883301,away,388287,Alexis Olmedo,yellowCards,0.0
+401883301,away,388287,Alexis Olmedo,goalsConceded,1.0
+401883301,away,388287,Alexis Olmedo,shotsFaced,0.0
+401883301,away,388287,Alexis Olmedo,goalAssists,0.0
+401883301,away,388287,Alexis Olmedo,offsides,0.0
+401883301,away,388287,Alexis Olmedo,shotsOnTarget,0.0
+401883301,away,388287,Alexis Olmedo,totalGoals,0.0
+401883301,away,388287,Alexis Olmedo,totalShots,1.0
+401883301,away,411412,Vladimir Silva,appearances,1.0
+401883301,away,411412,Vladimir Silva,foulsCommitted,0.0
+401883301,away,411412,Vladimir Silva,foulsSuffered,0.0
+401883301,away,411412,Vladimir Silva,ownGoals,0.0
+401883301,away,411412,Vladimir Silva,redCards,0.0
+401883301,away,411412,Vladimir Silva,subIns,1.0
+401883301,away,411412,Vladimir Silva,yellowCards,0.0
+401883301,away,411412,Vladimir Silva,goalsConceded,1.0
+401883301,away,411412,Vladimir Silva,shotsFaced,0.0
+401883301,away,411412,Vladimir Silva,goalAssists,0.0
+401883301,away,411412,Vladimir Silva,offsides,0.0
+401883301,away,411412,Vladimir Silva,shotsOnTarget,0.0
+401883301,away,411412,Vladimir Silva,totalGoals,0.0
+401883301,away,411412,Vladimir Silva,totalShots,1.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,appearances,1.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,foulsCommitted,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,foulsSuffered,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,ownGoals,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,redCards,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,subIns,1.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,yellowCards,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,goalsConceded,1.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,shotsFaced,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,goalAssists,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,offsides,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,shotsOnTarget,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,totalGoals,0.0
+401883301,away,3100796,Jorge Pérez-Lafuente Rey,totalShots,2.0

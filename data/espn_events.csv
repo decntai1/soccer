@@ -8290,3 +8290,16 @@ event_id,kind,side,period,player,minute,text
 401882288,yellow,home,2,David Jiménez,86',Yellow Card
 401882288,red,home,2,Carlos Domínguez,87',Red Card
 401882288,goal,away,2,Arkaitz Mariezkurrena,89',Goal
+401885027,goal,home,1,Ben Bobzien,3',Goal
+401885027,goal,home,1,Patrice Covic,10',Goal
+401885027,yellow,away,1,Fousseny Doumbia,26',Yellow Card
+401885027,yellow,away,2,Justin Butler,61',Yellow Card
+401885027,yellow,home,2,Ben Bobzien,61',Yellow Card
+401885027,goal,home,2,Jakob Lemmer,83',Goal
+401883301,yellow,away,1,Jan Oliveras,16',Yellow Card
+401883301,yellow,home,1,Jesé,34',Yellow Card
+401883301,yellow,away,1,Adrià Capdevila,41',Yellow Card
+401883301,yellow,home,1,Marvin,42',Yellow Card
+401883301,yellow,away,2,Joel Lopez Salguero,56',Yellow Card
+401883301,goal,away,2,Ángel Arcos,86',Goal
+401883301,goal,home,2,Jefté,90',Goal

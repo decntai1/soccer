@@ -47121,3 +47121,87 @@ event_id,side,player,player_id,starter,pos,sub_in,sub_out
 401882288,away,Unax Larrañaga,415441,False,SUB,False,False
 401882288,away,Sydney Osazuwa,378292,False,SUB,True,False
 401882288,away,Jon Eceizabarrena,406385,False,SUB,True,False
+401885027,home,Lennart Grill,231180,True,G,False,False
+401885027,home,Friedrich Müller,414492,True,CD-L,False,False
+401885027,home,Nicolai Rapp,216080,True,CD-R,False,True
+401885027,home,Simon Straudi,289694,True,LB,False,False
+401885027,home,Jonas Sterner,303921,True,RB,False,False
+401885027,home,Niklas Hauptmann,238522,True,AM,False,True
+401885027,home,Tobias Raschl,283345,True,LM,False,False
+401885027,home,Robert Wagner,336760,True,RM,False,True
+401885027,home,Vincent Vermeij,188414,True,F,False,True
+401885027,home,Ben Bobzien,323830,True,AM-L,False,True
+401885027,home,Patrice Covic,398005,True,AM-R,False,False
+401885027,home,Kennedy Okpala,361085,False,SUB,False,False
+401885027,home,Nils Froling,272696,False,SUB,False,False
+401885027,home,Lukas Boeder,212480,False,SUB,True,False
+401885027,home,Aaron Riedel,5335082,False,SUB,False,False
+401885027,home,Tim Schreiber,290400,False,SUB,False,False
+401885027,home,Kaan Inanoglu,406449,False,SUB,True,False
+401885027,home,Christoph Daferner,287716,False,SUB,True,False
+401885027,home,Jakob Lemmer,324612,False,SUB,True,False
+401885027,home,Ahmet Muhamedbegovic,250896,False,SUB,True,False
+401885027,away,Marcel Lotka,304903,True,G,False,False
+401885027,away,Ryan Malone,291908,True,CD,False,False
+401885027,away,Fousseny Doumbia,404775,True,CD-L,False,True
+401885027,away,King Manu,373993,True,CD-R,False,False
+401885027,away,Leonardo Bittencourt,157560,True,CM-L,False,False
+401885027,away,Lukas Michelbrink,398040,True,CM-R,False,True
+401885027,away,Christian Kinsombi,291736,True,LM,False,True
+401885027,away,Henry Rorig,306061,True,RM,False,False
+401885027,away,Dmytro Bohdanov,386460,True,F,False,True
+401885027,away,Justin Butler,304045,True,CF-L,False,False
+401885027,away,Tolcay Cigerci,212474,True,CF-R,False,True
+401885027,away,Aaron Reschke,3108145,False,SUB,True,False
+401885027,away,Kevin Kratzsch,306723,False,SUB,False,False
+401885027,away,Fabian Balg,5325994,False,SUB,True,False
+401885027,away,Tim Campulka,289335,False,SUB,False,False
+401885027,away,Axel Borgmann,207105,False,SUB,True,False
+401885027,away,Dominik Pelivan,269468,False,SUB,False,False
+401885027,away,Jannis Boziaris,406663,False,SUB,True,False
+401885027,away,Moritz Hannemann,387628,False,SUB,True,False
+401885027,away,Jonas Hofmann,174617,False,SUB,False,False
+401883301,home,Caro,239387,True,G,False,True
+401883301,home,Juanma Herzog,367729,True,CD-L,False,False
+401883301,home,Álex Suárez,121611,True,CD-R,False,False
+401883301,home,Adrián Rodríguez Del Rosario,3144268,True,LB,False,True
+401883301,home,Marvin,307916,True,RB,False,False
+401883301,home,Kirian Rodríguez,288936,True,CM-L,False,False
+401883301,home,Enzo Loiodice,272870,True,CM-R,False,True
+401883301,home,Ale García,325873,True,LM,False,True
+401883301,home,Iván Jaime,280489,True,RM,False,False
+401883301,home,Manu Fuster,292774,True,CF-L,False,False
+401883301,home,Jesé,162453,True,CF-R,False,True
+401883301,home,Sergio Ruiz,184759,False,SUB,False,False
+401883301,home,Giovanni Bonfanti,335952,False,SUB,False,False
+401883301,home,Andrés Rodríguez,375799,False,SUB,True,False
+401883301,home,Jeredian José López Méndez,5333407,False,SUB,False,False
+401883301,home,Mateo Acimovic,387901,False,SUB,True,False
+401883301,home,Elias Romero,241461,False,SUB,True,False
+401883301,home,Nicholas Opoku,256836,False,SUB,False,False
+401883301,home,Iñaki González,367731,False,SUB,False,False
+401883301,home,Jefté,165671,False,SUB,True,False
+401883301,home,Aboubacar Bassinga,379136,False,SUB,False,False
+401883301,home,Iván Medina,414085,False,SUB,False,False
+401883301,home,Adri Suárez,406376,False,SUB,True,False
+401883301,away,Coke Carrillo,329669,True,G,False,False
+401883301,away,Enrique Ribes,3100794,True,CD,False,False
+401883301,away,Joel Lopez Salguero,308763,True,CD-L,False,False
+401883301,away,Anxo Rodríguez,421889,True,CD-R,False,True
+401883301,away,Adrià Capdevila,374626,True,CM-L,False,True
+401883301,away,Pablo Meixús,414291,True,CM-R,False,True
+401883301,away,Jan Oliveras,333981,True,LM,False,True
+401883301,away,Frank Germain Jonathan Miller,3100792,True,RM,False,False
+401883301,away,Alvaro Marin,367442,True,F,False,True
+401883301,away,Ángel Arcos,415036,True,CF-L,False,False
+401883301,away,Aldrine Kibet,386167,True,CF-R,False,False
+401883301,away,Stefan Bajcetic,330605,False,SUB,True,False
+401883301,away,David Sueiro Muiños,3143478,False,SUB,True,False
+401883301,away,Marcos González,376424,False,SUB,False,False
+401883301,away,Caio Albado Barone,357201,False,SUB,False,False
+401883301,away,Angel Davila Outerelo,3107949,False,SUB,False,False
+401883301,away,Hugo López,194253,False,SUB,False,False
+401883301,away,Noah Rodríguez Guallar,3100798,False,SUB,False,False
+401883301,away,Alexis Olmedo,388287,False,SUB,True,False
+401883301,away,Vladimir Silva,411412,False,SUB,True,False
+401883301,away,Jorge Pérez-Lafuente Rey,3100796,False,SUB,True,False
