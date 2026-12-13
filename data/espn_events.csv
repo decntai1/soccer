@@ -8381,3 +8381,14 @@ event_id,kind,side,period,player,minute,text
 401883088,yellow,away,2,Alex Fores,81',Yellow Card
 401883088,yellow,home,2,Adam Buksa,83',Yellow Card
 401883088,yellow,away,2,Sergio González,90'+7',Yellow Card
+401899494,yellow,away,1,Bruno Verrengia,20',Yellow Card
+401899494,yellow,away,1,Federico Di Francesco,22',Yellow Card
+401899494,goal,home,1,Giuseppe Ambrosino,25',Goal
+401899494,yellow,home,1,Gastón Brugman,33',Yellow Card
+401899494,yellow,home,1,Daniel Tonoli,37',Yellow Card
+401899494,yellow,home,1,Kleis Bozhanaj,40',Yellow Card
+401899494,red,home,2,Gastón Brugman,52',Red Card
+401899494,yellow,away,2,Marco Ruggero,55',Yellow Card
+401899494,yellow,away,2,Franky Tchaouna,59',Yellow Card
+401899494,yellow,home,2,Giacomo Olzer,90'+3',Yellow Card
+401899494,yellow,home,2,Daniele Montevago,90'+4',Yellow Card
