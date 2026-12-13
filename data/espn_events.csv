@@ -8303,3 +8303,81 @@ event_id,kind,side,period,player,minute,text
 401883301,yellow,away,2,Joel Lopez Salguero,56',Yellow Card
 401883301,goal,away,2,Ángel Arcos,86',Goal
 401883301,goal,home,2,Jefté,90',Goal
+401880096,goal,away,1,Mathias Kvistgaarden,5',Goal - Header
+401880096,goal,home,1,Freddie Draper,10',Goal
+401880096,goal,home,1,Recco Hackett-Fairchild,37',Goal
+401880096,goal,away,2,Anthony Musaba,64',Goal
+401880096,yellow,home,2,Recco Hackett-Fairchild,79',Yellow Card
+401880096,yellow,away,2,Jack Stacey,84',Yellow Card
+401885022,goal,away,1,Fabian Reese,1',Goal
+401885022,yellow,away,1,Bence Dárdai,13',Yellow Card
+401885022,goal,away,2,Alexander Bernhardsson,65',Goal
+401885028,goal,away,1,Budu Zivzivadze,13',Goal
+401885028,goal,home,1,Sean Klaiber,19',Goal
+401885028,goal,home,1,Philipp Hofmann,43',Goal
+401885028,goal,away,2,Alessandro Vogt,70',Goal
+401885028,goal,home,2,Christian Rasmussen,72',Goal
+401885028,goal,home,2,Jean-Manuel Mbom,82',Goal
+401885021,yellow,home,1,Jannik Müller,22',Yellow Card
+401885021,red,away,1,Arkadiusz Pyrka,35',Red Card
+401885021,yellow,home,1,Patrick Kammerbauer,43',Yellow Card
+401885021,yellow,home,2,Leonhard Munst,73',Yellow Card
+401899497,yellow,home,1,Adrian Lickunas,9',Yellow Card
+401899497,goal,home,1,Federico Bonazzoli,24',Goal
+401899497,yellow,away,1,Tommaso Macchioni,35',Yellow Card
+401899497,goal,away,2,Fabio Abiuso,63',Penalty - Scored
+401899497,goal,away,2,Gabriele Parlanti,65',Goal
+401899497,yellow,away,2,Nicolò Cudrig,86',Yellow Card
+401899497,goal,home,2,Federico Bonazzoli,90',Penalty - Scored
+401899497,yellow,home,2,Matteo Bianchetti,90'+5',Yellow Card
+401899491,goal,home,1,Lorenzo Anghelè,9',Goal
+401899491,yellow,home,2,Kenny Mixtur,52',Yellow Card
+401899490,yellow,away,1,Matteo Gilli,21',Yellow Card
+401899490,yellow,away,1,Mauro Coppolaro,25',Yellow Card
+401899490,yellow,away,1,Julián Illanes,29',Yellow Card
+401899490,yellow,home,2,Luca Parodi,55',Yellow Card
+401899490,yellow,home,2,Andrea Tiritiello,59',Yellow Card
+401899490,goal,away,2,Mattia Sala,80',Goal
+401899490,yellow,home,2,Lucas Felippe Martello Nascimento,84',Yellow Card
+401899490,yellow,away,2,Pietro Cianci,90'+5',Yellow Card
+401899499,goal,home,1,Walid Cheddira,31',Penalty - Scored
+401899499,goal,away,1,Luca Belardinelli,33',Goal
+401899499,goal,away,2,Filippo Distefano,50',Goal
+401899499,goal,home,2,Walid Cheddira,66',Penalty - Scored
+401899499,goal,home,2,Raffaele Russo,72',Goal
+401899499,goal,away,2,Lapo Deli,90',Goal
+401899499,goal,home,2,Luca Di Maggio,90'+2',Goal
+401899499,yellow,home,2,Tommaso Cancellotti,90'+6',Yellow Card
+401883091,yellow,home,1,Malcom Adu Ares,12',Yellow Card
+401883091,yellow,away,1,Jorge,19',Yellow Card
+401883091,yellow,home,1,Jon Guruzeta,40',Yellow Card
+401883091,yellow,away,2,Andrés Cuenca,56',Yellow Card
+401883091,yellow,away,2,Enol Prendes,60',Yellow Card
+401883091,yellow,away,2,Andrés Ferrari,69',Yellow Card
+401883091,red,home,2,Anaitz Arbilla,75',Red Card
+401883091,red,away,2,Andrés Ferrari,82',Red Card
+401883090,yellow,home,1,Sergio López,32',Yellow Card
+401883090,yellow,home,1,Gerard Gumbau,35',Yellow Card
+401883090,yellow,away,1,Mateu Morey,40',Yellow Card
+401883090,yellow,home,2,Juanjo,62',Yellow Card
+401883090,yellow,home,2,Manu Lama,84',Yellow Card
+401883090,yellow,home,2,Diego Hormigo,85',Yellow Card
+401883092,yellow,home,1,Rubén González,5',Yellow Card
+401883092,yellow,away,1,Iñigo Córdoba,6',Yellow Card
+401883092,yellow,home,1,Eder García,19',Yellow Card
+401883092,yellow,home,1,Adnane Ghailan,33',Yellow Card
+401883092,yellow,home,1,Cristian Carracedo,35',Yellow Card
+401883092,yellow,home,1,Álex Martín,42',Yellow Card
+401883092,goal,home,1,Percan,43',Goal
+401883092,goal,away,1,Juanjo,45'+2',Goal
+401883092,goal,away,2,Israel Suero,52',Penalty - Scored
+401883092,goal,away,2,Adam Jakobsen,71',Goal
+401883092,goal,away,2,Ousmane Camara,86',Goal
+401883088,goal,home,1,John Donald,22',Goal
+401883088,yellow,home,1,John Donald,23',Yellow Card
+401883088,yellow,away,1,Brais Martínez,37',Yellow Card
+401883088,red,home,2,Fuentes,70',Red Card
+401883088,yellow,home,2,Miguel Calatayud,80',Yellow Card
+401883088,yellow,away,2,Alex Fores,81',Yellow Card
+401883088,yellow,home,2,Adam Buksa,83',Yellow Card
+401883088,yellow,away,2,Sergio González,90'+7',Yellow Card
