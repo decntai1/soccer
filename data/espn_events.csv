@@ -8392,3 +8392,12 @@ event_id,kind,side,period,player,minute,text
 401899494,yellow,away,2,Franky Tchaouna,59',Yellow Card
 401899494,yellow,home,2,Giacomo Olzer,90'+3',Yellow Card
 401899494,yellow,home,2,Daniele Montevago,90'+4',Yellow Card
+401883087,goal,home,1,Adrián Arnun,22',Goal
+401883087,goal,home,1,Adrián Arnun,42',Goal
+401883087,red,home,2,Carlos Clerc,58',Red Card
+401883087,yellow,home,2,Julien Ponceau,58',Yellow Card
+401883087,goal,away,2,Christian Gomis,59',Penalty - Scored
+401883087,yellow,home,2,Miguel Rubio,64',Yellow Card
+401883087,yellow,home,2,Daniel Pérez,84',Yellow Card
+401883087,yellow,away,2,César Álvarez,85',Yellow Card
+401883087,yellow,home,2,Iván Alejo,90'+3',Yellow Card
