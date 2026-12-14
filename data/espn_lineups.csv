@@ -47815,3 +47815,49 @@ event_id,side,player,player_id,starter,pos,sub_in,sub_out
 401883087,away,Jesús Álvarez,102805,False,SUB,False,False
 401883087,away,Yerover Gómez Vera,5336690,False,SUB,False,False
 401883087,away,Iván Chapela,324482,False,SUB,False,False
+401882289,home,Ramon Vila,354450,True,G,False,False
+401882289,home,Iker Ortega,310837,True,CD-L,False,False
+401882289,home,Floris Smand,346837,True,CD-R,False,True
+401882289,home,David Ruiz Montero,412135,True,LB,False,False
+401882289,home,Álex Ibarrondo,407406,True,RB,False,False
+401882289,home,Justin Smith,113146,True,CM-L,False,False
+401882289,home,Marcos Bustillo,354251,True,CM-R,False,True
+401882289,home,Pau Cabanes,384544,True,LM,False,True
+401882289,home,Jordi Martín,331710,True,RM,False,True
+401882289,home,Manuel Nieto,299935,True,CF-L,False,True
+401882289,home,Roberto López,308145,True,CF-R,False,False
+401882289,home,Fidel,147491,False,SUB,True,False
+401882289,home,Carlos Guirao,389266,False,SUB,True,False
+401882289,home,Juan Palomares,331424,False,SUB,False,False
+401882289,home,Álex Serra,375724,False,SUB,True,False
+401882289,home,Jorge Rastrojo,374618,False,SUB,True,False
+401882289,home,Javier Olaizola,11719,False,SUB,False,False
+401882289,home,Aingeru Olabarrieta,377833,False,SUB,True,False
+401882289,home,Borja Calvo,354252,False,SUB,False,False
+401882289,home,Waldo Rubio,269583,False,SUB,False,False
+401882289,home,Javier Martínez,278205,False,SUB,False,False
+401882289,home,Julien Yanda,396893,False,SUB,False,False
+401882289,home,Juan Larios,325545,False,SUB,False,False
+401882289,away,Pau López,203061,True,G,False,False
+401882289,away,Gael Alonso,319228,True,CD,False,False
+401882289,away,Marc Bombardó,347509,True,CD-L,False,False
+401882289,away,Juan Sebastian Serrano,370603,True,CD-R,False,True
+401882289,away,Hugo Solozabal,353815,True,CM-L,False,False
+401882289,away,Marc Domenech,389455,True,CM-R,False,True
+401882289,away,Thomas Carrique,267058,True,LM,False,False
+401882289,away,Diego Diaz,396027,True,RM,False,True
+401882289,away,Lautaro De León,310973,True,F,False,True
+401882289,away,Moró Sidibe,331382,True,CF-L,False,False
+401882289,away,Hugo López,194253,True,CF-R,False,True
+401882289,away,Nico Ratti,207729,False,SUB,False,False
+401882289,away,Stefan Golubović,259097,False,SUB,True,False
+401882289,away,Sergio Molina,171552,False,SUB,False,False
+401882289,away,Jordi Cano,331370,False,SUB,False,False
+401882289,away,Efe Akman,345239,False,SUB,True,False
+401882289,away,Nacho Quintana,332016,False,SUB,False,False
+401882289,away,Álex Calvo,359907,False,SUB,False,False
+401882289,away,Julian Rijkhoff,344667,False,SUB,False,False
+401882289,away,Andoni López,236593,False,SUB,True,False
+401882289,away,Lautaro Spatz,354532,False,SUB,False,False
+401882289,away,Randy Schneider,320854,False,SUB,True,False
+401882289,away,Diego Alende,219073,False,SUB,True,False

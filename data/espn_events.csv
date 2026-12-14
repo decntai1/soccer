@@ -8401,3 +8401,11 @@ event_id,kind,side,period,player,minute,text
 401883087,yellow,home,2,Daniel Pérez,84',Yellow Card
 401883087,yellow,away,2,César Álvarez,85',Yellow Card
 401883087,yellow,home,2,Iván Alejo,90'+3',Yellow Card
+401882289,yellow,away,1,Marc Domenech,1',Yellow Card
+401882289,goal,home,1,Marcos Bustillo,10',Goal
+401882289,goal,away,1,Hugo López,20',Goal
+401882289,yellow,away,1,Gael Alonso,29',Yellow Card
+401882289,goal,away,2,Moró Sidibe,47',Goal
+401882289,yellow,home,2,Iker Ortega,64',Yellow Card
+401882289,yellow,away,2,Thomas Carrique,90'+2',Yellow Card
+401882289,yellow,away,2,Efe Akman,90'+3',Yellow Card
