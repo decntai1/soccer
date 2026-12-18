@@ -8437,3 +8437,8 @@ event_id,kind,side,period,player,minute,text
 401881345,goal,home,1,Jack Payne,14',Goal
 401881345,goal,away,2,Maleace Asamoah,88',Goal
 401881345,yellow,away,2,Maleace Asamoah,90'+3',Yellow Card
+401881214,goal,away,1,Will Aimson,38',Goal
+401881214,yellow,home,2,Jordan Gibson,65',Yellow Card
+401881214,yellow,away,2,Adebola Oluwo,77',Yellow Card
+401881214,yellow,away,2,Dan Scarr,90'+1',Yellow Card
+401881214,goal,home,2,Jack Lankester,90'+2',Penalty - Scored
