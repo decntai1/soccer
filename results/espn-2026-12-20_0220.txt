@@ -1,0 +1,7 @@
+  eng.2: 12 games listed, 11 new finished, 11 with corners
+  eng.3: 12 games listed, 11 new finished, 11 with corners
+  eng.4: 12 games listed, 10 new finished, 10 with corners
+  ger.2: 9 games listed, 4 new finished, 4 with corners
+  ita.2: 10 games listed, 7 new finished, 7 with corners
+  esp.2: 10 games listed, 5 new finished, 5 with corners
+ESPN: 48 games written, 78 requests
