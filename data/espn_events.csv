@@ -8902,3 +8902,13 @@ event_id,kind,side,period,player,minute,text
 401882286,yellow,home,2,Pablo Santiago,62',Yellow Card
 401882286,yellow,home,2,Lucas Alcázar,71',Yellow Card
 401882286,yellow,home,2,Michal Willmann,90'+3',Yellow Card
+401883300,yellow,away,1,Marcos Bustillo,8',Yellow Card
+401883300,goal,home,1,Alvaro Marin,26',Goal
+401883300,yellow,home,1,Enrique Ribes,28',Yellow Card
+401883300,goal,away,1,Roberto López,38',Goal
+401883300,goal,away,1,Manuel Nieto,41',Goal
+401883300,goal,away,2,Roberto López,48',Goal
+401883300,yellow,away,2,Justin Smith,56',Yellow Card
+401883300,yellow,away,2,Jordi Martín,78',Yellow Card
+401883300,yellow,away,2,Javier Martínez,81',Yellow Card
+401883300,yellow,home,2,Alvaro Marin,88',Yellow Card

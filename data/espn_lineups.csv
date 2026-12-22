@@ -50601,3 +50601,46 @@ event_id,side,player,player_id,starter,pos,sub_in,sub_out
 401882286,away,Chinaza Marvellous Onouha Okonyia,3128637,False,SUB,True,False
 401882286,away,Benedikt Gimber,220716,False,SUB,False,False
 401882286,away,Bourama Dembelé,423021,False,SUB,False,False
+401883300,home,Coke Carrillo,329669,True,G,False,False
+401883300,home,Pablo Meixús,414291,True,CD,False,True
+401883300,home,Joel Lopez Salguero,308763,True,CD-L,False,True
+401883300,home,Enrique Ribes,3100794,True,CD-R,False,False
+401883300,home,Mateo Sobral,3101284,True,CM-L,False,True
+401883300,home,Stefan Bajcetic,330605,True,CM-R,False,True
+401883300,home,Jan Oliveras,333981,True,LM,False,False
+401883300,home,Frank Germain Jonathan Miller,3100792,True,RM,False,False
+401883300,home,Alvaro Marin,367442,True,F,False,False
+401883300,home,Óscar Marcos,405521,True,CF-L,False,False
+401883300,home,Hugo Cuenca,365843,True,CF-R,False,True
+401883300,home,Marcos González,376424,False,SUB,False,False
+401883300,home,Angel Davila Outerelo,3107949,False,SUB,True,False
+401883300,home,Vladimir Silva,411412,False,SUB,True,False
+401883300,home,Alexis Olmedo,388287,False,SUB,True,False
+401883300,home,Adrià Capdevila,374626,False,SUB,True,False
+401883300,home,Jorge Pérez-Lafuente Rey,3100796,False,SUB,False,False
+401883300,home,Noah Rodríguez Guallar,3100798,False,SUB,False,False
+401883300,home,Aldrine Kibet,386167,False,SUB,True,False
+401883300,home,Caio Albado Barone,357201,False,SUB,False,False
+401883300,away,Ramon Vila,354450,True,G,False,False
+401883300,away,Iker Ortega,310837,True,CD-L,False,False
+401883300,away,Floris Smand,346837,True,CD-R,False,False
+401883300,away,David Ruiz Montero,412135,True,LB,False,False
+401883300,away,Álex Ibarrondo,407406,True,RB,False,False
+401883300,away,Justin Smith,113146,True,CM-L,False,False
+401883300,away,Marcos Bustillo,354251,True,CM-R,False,True
+401883300,away,Jordi Martín,331710,True,LM,False,False
+401883300,away,Fidel,147491,True,RM,False,True
+401883300,away,Roberto López,308145,True,CF-L,False,True
+401883300,away,Jorge Rastrojo,374618,True,CF-R,False,True
+401883300,away,Carlos Guirao,389266,False,SUB,True,False
+401883300,away,Javier Olaizola,11719,False,SUB,False,False
+401883300,away,Aingeru Olabarrieta,377833,False,SUB,True,False
+401883300,away,Dinis Rodrigues,407541,False,SUB,False,False
+401883300,away,Juan Palomares,331424,False,SUB,False,False
+401883300,away,Álex Serra,375724,False,SUB,False,False
+401883300,away,Julien Yanda,396893,False,SUB,False,False
+401883300,away,Borja Calvo,354252,False,SUB,False,False
+401883300,away,Juan Larios,325545,False,SUB,False,False
+401883300,away,Manuel Nieto,299935,False,SUB,True,True
+401883300,away,Waldo Rubio,269583,False,SUB,True,False
+401883300,away,Javier Martínez,278205,False,SUB,True,False
