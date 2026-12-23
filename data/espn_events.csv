@@ -8912,3 +8912,7 @@ event_id,kind,side,period,player,minute,text
 401883300,yellow,away,2,Jordi Martín,78',Yellow Card
 401883300,yellow,away,2,Javier Martínez,81',Yellow Card
 401883300,yellow,home,2,Alvaro Marin,88',Yellow Card
+401880833,goal,home,1,George Abbott,30',Goal
+401880833,yellow,home,2,Deji Oshilaja,62',Yellow Card
+401880833,goal,away,2,Armando Dobra,63',Goal
+401880833,yellow,away,2,Somtochukwu Boniface,88',Yellow Card
