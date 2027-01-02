@@ -1,4 +1,4 @@
-# Soccer ledger report (soccer-0.2, 2027-01-01)
+# Soccer ledger report (soccer-0.2, 2027-01-02)
 
 **NOT VERIFIED. Five results across market types have not been hand-checked (`handcheck`). Do not quote any number below.**
 

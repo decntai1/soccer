@@ -9474,3 +9474,190 @@ event_id,kind,side,period,player,minute,text
 401880677,goal,home,2,Josh Stones,52',Goal
 401880677,goal,away,2,Adam Murphy,60',Goal
 401880677,yellow,home,2,Joey Grey,66',Yellow Card
+401879660,goal,home,1,Mathis Servais,15',Goal
+401879660,yellow,home,1,Lyndon Dykes,18',Yellow Card
+401879660,goal,home,1,Mathis Servais,23',Penalty - Scored
+401879660,yellow,home,1,Jake Cooper,32',Yellow Card
+401879660,yellow,home,1,Elkan Baggott,40',Yellow Card
+401879660,yellow,away,2,Jordan James,63',Yellow Card
+401879660,yellow,home,2,Ryan Leonard,67',Yellow Card
+401879660,yellow,away,2,Sean Neave,86',Yellow Card
+401879660,yellow,home,2,Jenson Metcalfe,90'+2',Yellow Card
+401879660,yellow,home,2,Taïryk Arconte,90'+5',Yellow Card
+401879660,yellow,away,2,Ladislav Krejcí,90'+5',Yellow Card
+401879665,goal,away,1,Ryan Kavuma-Mcqueen,17',Penalty - Scored
+401879665,yellow,away,1,Zak Swanson,45'+1',Yellow Card
+401879665,goal,home,2,August Priske,57',Goal
+401879665,yellow,home,2,Taylor Gardner-Hickman,62',Yellow Card
+401879665,yellow,away,2,Ebrima Adams,65',Yellow Card
+401879665,goal,home,2,Christoph Klarer,80',Goal - Header
+401879665,yellow,away,2,Rocco Robert Shein,90'+5',Yellow Card
+401879665,yellow,home,2,Demarai Gray,90'+7',Yellow Card
+401879664,goal,away,1,Valentín Castellanos,3',Goal - Header
+401879664,yellow,away,1,Airidas Golambeckis,5',Yellow Card
+401879664,goal,home,2,Elijah Morrison,55',Goal - Header
+401879664,goal,away,2,Mohamadou Kanté,84',Goal
+401879662,yellow,home,1,Jacob Widell Zetterström,7',Yellow Card
+401879662,goal,away,1,Todd Cantwell,18',Penalty - Scored
+401879662,yellow,home,1,Shane Duffy,42',Yellow Card
+401879662,goal,home,2,Eiran Cashin,74',Goal
+401879661,goal,home,1,Aidan Morris,16',Goal
+401879661,goal,home,1,Tommy Conway,18',Goal
+401879661,goal,home,1,Aidan Morris,35',Goal
+401879661,goal,home,1,Amario Cozier-Duberry,38',Goal - Header
+401879661,goal,home,2,Sam Byram,48',Goal
+401879661,goal,home,2,Amario Cozier-Duberry,54',Goal
+401879661,goal,home,2,Kyle Joseph,77',Goal - Header
+401879661,goal,away,2,Alfie Jones,90',Own Goal
+401879659,yellow,home,1,Pelle Mattsson,14',Yellow Card
+401879659,goal,home,1,Andre Brooks,28',Goal
+401879659,goal,home,2,Anthony Musaba,53',Goal
+401879659,goal,home,2,Robert Street,59',Own Goal
+401879659,yellow,home,2,Ruairi McConville,79',Yellow Card
+401879658,yellow,away,1,Jack Moylan,6',Yellow Card
+401879658,yellow,away,1,Alex Robertson,17',Yellow Card
+401879658,goal,home,1,Ryan Manning,40',Goal - Free-kick
+401879658,yellow,away,2,Krystian Bielik,48',Yellow Card
+401879658,goal,home,2,Ryan Manning,53',Goal
+401879658,goal,away,2,Chris Willock,87',Goal
+401879658,yellow,home,2,Daniel Peretz,90'+6',Yellow Card
+401879657,goal,home,1,Zan Vipotnik,8',Goal - Header
+401879657,goal,home,1,Tom Iorpenda,25',Goal
+401879657,goal,away,1,Karlan Grant,42',Goal - Volley
+401879657,goal,home,1,Eom Ji-Sung,45'+4',Goal
+401879657,yellow,away,2,Oliver Skipp,75',Yellow Card
+401880562,goal,away,1,Ilias Chair,3',Goal
+401880562,yellow,away,1,Nicolas Madsen,44',Yellow Card
+401880562,yellow,home,2,Federico Ravaglia,58',Yellow Card
+401880562,yellow,home,2,Matthew Pollock,61',Yellow Card
+401880562,yellow,away,2,Tariq Lamptey,89',Yellow Card
+401880563,yellow,away,1,Justin Devenny,27',Yellow Card
+401880563,yellow,home,1,Rabby Nzingoula,39',Yellow Card
+401880563,yellow,home,1,George Campbell,44',Yellow Card
+401880563,yellow,away,1,Million Manhoef,45'+1',Yellow Card
+401880563,goal,home,2,Callum Styles,57',Goal
+401880564,goal,away,1,Ruben Rodrigues,15',Goal
+401880564,goal,away,2,Gaizka Larrazabal,56',Goal
+401880564,goal,home,2,Ryan Longman,67',Goal
+401879663,goal,away,1,Jordan Ayew,1',Goal
+401879663,goal,away,1,Romelle Donovan,10',Goal
+401879663,yellow,home,1,Aaron Ramsey,40',Yellow Card
+401879663,yellow,home,1,Largie Ramazani,45',Yellow Card
+401879663,yellow,away,2,Japhet Tanganga,51',Yellow Card
+401879663,goal,home,2,Ugo Raghouber,54',Goal
+401879663,goal,home,2,Jaydon Banel,56',Goal
+401879663,yellow,home,2,Ugo Raghouber,65',Yellow Card
+401879663,goal,home,2,Josh Laurent,74',Goal - Header
+401879663,goal,home,2,Largie Ramazani,90',Goal
+401880025,yellow,away,1,Harley Mills,19',Yellow Card
+401880025,goal,away,1,Ethan Williams,29',Goal
+401880025,yellow,away,2,Ben Woods,53',Yellow Card
+401880025,yellow,home,2,Ollie Harrison,58',Yellow Card
+401880025,goal,away,2,Ethan Williams,74',Goal
+401880025,yellow,home,2,Myles Hippolyte,76',Yellow Card
+401880025,goal,away,2,Brandon Khela,86',Goal
+401880025,yellow,home,2,James Tilley,90'+2',Yellow Card
+401880024,goal,away,1,Luka Smyth,11',Goal
+401880024,yellow,away,1,James Gibbons,15',Yellow Card
+401880024,yellow,home,1,Jubril Adesope Okedina,40',Yellow Card
+401880024,goal,home,1,Reyes Cleary,41',Goal
+401880024,yellow,away,1,Luka Smyth,43',Yellow Card
+401880024,yellow,home,1,Isaac Smith,45',Yellow Card
+401880024,yellow,home,2,Jonathan Bland,47',Yellow Card
+401880024,yellow,away,2,Conor Grant,50',Yellow Card
+401880024,goal,away,2,Nicholas Tsaroulla,55',Goal
+401880024,yellow,away,2,Oliver Cooper,75',Yellow Card
+401880024,yellow,away,2,Ishé Samuels-Smith,83',Yellow Card
+401880024,yellow,away,2,Max Sanders,90'+2',Yellow Card
+401880023,yellow,home,1,Jordan Brown,18',Yellow Card
+401880023,goal,home,1,Jerry Yates,25',Goal
+401880023,yellow,away,1,Jack Senior,27',Yellow Card
+401880023,goal,away,1,Neill Byrne,37',Goal
+401880023,goal,home,1,James Collins,43',Own Goal
+401880023,yellow,away,2,Robbie Gotts,57',Yellow Card
+401880023,goal,away,2,Sean Grehan,80',Goal
+401880022,goal,away,1,Kaelan Casey,8',Goal
+401880022,yellow,away,1,Carl Piergianni,11',Yellow Card
+401880022,yellow,home,1,Ethon Archer,14',Yellow Card
+401880022,yellow,home,1,Markus Ifill,26',Yellow Card
+401880022,goal,away,1,Lewis Freestone,45'+7',Goal
+401880022,yellow,home,2,Deon Woodman,52',Yellow Card
+401880022,yellow,home,2,Mitchell Pinnock,68',Yellow Card
+401880022,yellow,away,2,Saxon Earley,68',Yellow Card
+401880022,goal,home,2,Victor Adeboyejo,76',Goal
+401880022,yellow,home,2,Tariqe Kumahl Malachi Akwesi Fosu-Henry,80',Yellow Card
+401880022,yellow,home,2,Omar Sowunmi,86',Yellow Card
+401880022,yellow,away,2,Jordan Roberts,90',Yellow Card
+401880022,yellow,home,2,Chanse Headman,90'+1',Yellow Card
+401880022,yellow,away,2,Josh Magennis,90'+1',Yellow Card
+401880020,yellow,home,1,Idris El Mizouni,8',Yellow Card
+401880020,yellow,away,1,Ciaron Brown,28',Yellow Card
+401880020,yellow,home,1,Fin Stevens,40',Yellow Card
+401880020,yellow,home,2,Alex Gilbert,50',Yellow Card
+401880020,goal,home,2,Jaze Kabia,83',Goal
+401880020,yellow,home,2,Aaron Connolly,90',Yellow Card
+401880018,goal,away,2,Callum Paterson,54',Goal
+401880018,yellow,away,2,Elijah Campbell,57',Yellow Card
+401880018,yellow,away,2,Jack Sanders,62',Yellow Card
+401880018,yellow,away,2,Ryan Wintle,84',Yellow Card
+401880017,yellow,away,2,Sean Roughan,71',Yellow Card
+401880017,goal,home,2,Jamal Lowe,75',Penalty - Scored
+401880017,yellow,home,2,Yan Valery,76',Yellow Card
+401880017,goal,away,2,Jack Whatmough,77',Goal
+401880015,yellow,home,1,Christian Saydee,30',Yellow Card
+401880015,goal,home,1,Christian Saydee,39',Goal
+401880015,yellow,home,2,Jon Mellish,49',Yellow Card
+401880015,yellow,home,2,Morgan Fox,77',Yellow Card
+401880015,yellow,away,2,Corey O'Keefe,77',Yellow Card
+401880015,goal,away,2,Matthew Pennington,83',Goal
+401880014,goal,away,1,Emil Riis Jakobsen,26',Goal
+401880014,yellow,home,2,Josh Scowen,69',Yellow Card
+401880014,goal,away,2,Emil Riis Jakobsen,73',Goal
+401880676,yellow,away,2,Isaac Fletcher,76',Yellow Card
+401880676,goal,home,2,Tyler Walton,90'+2',Goal
+401880674,goal,away,1,Mike Fondop-Talom,31',Goal
+401880674,yellow,home,1,Luke Offord,33',Yellow Card
+401880674,yellow,home,1,Calum Agius,38',Yellow Card
+401880674,goal,away,1,Calum Kavanagh,39',Penalty - Scored
+401880674,goal,home,2,Jordan Gibson,53',Goal
+401880674,yellow,away,2,Gus Scott-Morriss,68',Yellow Card
+401880674,yellow,away,2,Will Sutton,80',Yellow Card
+401880674,yellow,home,2,Jack Lankester,90'+4',Yellow Card
+401880672,goal,away,1,Bobby Faulkner,13',Goal
+401880672,yellow,away,1,Tom Conlon,19',Yellow Card
+401880672,goal,away,1,Charlie Whitaker,32',Goal
+401880672,yellow,away,1,Jacob Slater,36',Yellow Card
+401880672,yellow,away,1,Jordan Davies,38',Yellow Card
+401880672,goal,home,1,Iwan Morgan,40',Goal
+401880672,yellow,home,2,Cameron McJannett,61',Yellow Card
+401880672,yellow,away,2,George Nevett,73',Yellow Card
+401880672,goal,home,2,Géza Dávid Turi,86',Goal
+401880672,goal,home,2,Andy Cook,90',Goal
+401880672,yellow,away,2,Charlie Whitaker,90'+2',Yellow Card
+401880671,yellow,home,1,Matty Jacob,17',Yellow Card
+401880671,yellow,home,1,Lee Jenkins,28',Yellow Card
+401880671,goal,home,1,Matthew Dibley-Dias,43',Goal
+401880671,yellow,away,2,Michael Williams,47',Yellow Card
+401880671,goal,home,2,Yahya Bamba,48',Penalty - Scored
+401880671,yellow,home,2,Matthew Dibley-Dias,84',Yellow Card
+401880669,goal,away,1,Ronan Coughlan,11',Goal
+401880669,yellow,home,1,Jasper Moon,35',Yellow Card
+401880668,yellow,away,1,Ryan Stirk,21',Yellow Card
+401880668,goal,away,1,Kaiden Wilson,35',Own Goal
+401880668,goal,away,1,Lee Bonis,44',Goal
+401880668,yellow,home,2,Luke Hannant,47',Yellow Card
+401880668,yellow,home,2,Harvey Gilmour,81',Yellow Card
+401880666,goal,away,1,Jake Evans,8',Goal
+401880666,yellow,home,1,Andrew Dallas,38',Yellow Card
+401880666,goal,away,1,Charlie Mccann,45'+1',Goal
+401880666,goal,home,2,Reece Smith,67',Goal
+401880666,yellow,away,2,Pierce Sweeney,70',Yellow Card
+401880666,goal,home,2,Aaron Pressley,77',Goal
+401880666,yellow,home,2,Harrison Burke,88',Yellow Card
+401880666,goal,home,2,Reece Smith,90'+2',Goal
+401880665,goal,home,1,Harry Boyes,2',Goal
+401880665,yellow,away,2,Will Aimson,46',Yellow Card
+401880665,goal,away,2,Brendan Sarpong-Wiredu,53',Goal
+401880665,yellow,away,2,Brendan Sarpong-Wiredu,65',Yellow Card
+401880665,goal,away,2,Macaulay Langstaff,77',Goal
+401880665,yellow,away,2,Kelly N'Mai,90'+2',Yellow Card
